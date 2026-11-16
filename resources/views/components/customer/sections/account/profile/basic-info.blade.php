@@ -22,7 +22,7 @@
             <div class="relative flex items-center">
                 <span
                     class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-[20px]">person_outline</span>
-                <input id="fullName" type="text" class="{{ $input }}" value="Nguyễn Hoàng Nam">
+                <input id="fullName" type="text" class="{{ $input }}" value="{{ $user->name }}">
             </div>
         </div>
 
@@ -33,7 +33,7 @@
                 <span
                     class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-[20px]">calendar_today</span>
                 <input id="dob" type="text" placeholder="DD/MM/YYYY" class="{{ $input }}"
-                    value="15/08/1995">
+                    value="{{ $user->birth_date ? $user->birth_date->format('d/m/Y') : 'chưa có ngày sinh' }}">
             </div>
             <span class="font-body-sm text-body-sm text-on-surface-variant">Nhận voucher quà tặng đặc biệt vào ngày sinh
                 nhật!</span>
@@ -53,7 +53,7 @@
             <div class="relative flex items-center">
                 <span
                     class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-[20px]">mail</span>
-                <input id="email" type="email" class="{{ $input }}" value="hoangnam.nguyen@email.com">
+                <input id="email" type="email" class="{{ $input }}" value="{{ $user->email?: 'chưa có email' }}">
             </div>
         </div>
 
@@ -76,7 +76,7 @@
             <div class="relative flex items-center">
                 <span
                     class="material-symbols-outlined absolute left-3.5 text-on-surface-variant text-[20px]">call</span>
-                <input id="phone" type="tel" class="{{ $input }}" value="0912 345 678">
+                <input id="phone" type="tel" class="{{ $input }}" value="{{ $user->phone?: 'chưa có số điện thoại' }}">
             </div>
         </div>
     </div>

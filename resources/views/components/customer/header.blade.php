@@ -49,9 +49,6 @@
 
             <a class="px-space-md py-2 transition-all rounded-full font-label-lg {{ request()->routeIs('deals') ? 'bg-primary-container text-on-primary-container font-semibold' : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container' }}"
                 href="{{ route('deals') }}">Khuyến mãi</a>
-
-            <a class="px-space-md py-2 transition-all rounded-full font-label-lg {{ request()->routeIs('account.orders', 'order') ? 'bg-primary-container text-on-primary-container font-semibold' : 'text-on-surface-variant hover:text-on-surface hover:bg-surface-container' }}"
-                href="{{ route('account.orders') }}">Đơn của tôi</a>
         </nav>
 
         <!-- Giỏ hàng, Thông báo & Profile người dùng -->

@@ -23,7 +23,7 @@ Route::get('/shop/{slug}', function (string $slug) {
 
 // Tài khoản là dữ liệu cá nhân, bắt buộc phải đăng nhập.
 Route::middleware('auth')->group(function () {
-    Route::get('/account', [AccountController::class, 'vouchers'])->name('account');
+    Route::get('/account', [AccountController::class, 'profile'])->name('account');
 
     Route::prefix('account')->name('account.')->group(function () {
         Route::get('/profile', [AccountController::class, 'profile'])->name('profile');
@@ -32,11 +32,7 @@ Route::middleware('auth')->group(function () {
         Route::get('/addresses', [AccountController::class, 'addresses'])->name('addresses');
         Route::get('/favorites', [AccountController::class, 'favorites'])->name('favorites');
     });
-
-    // Giữ các URL cũ để liên kết đang dùng không bị hỏng.
-    Route::get('/profile', [AccountController::class, 'vouchers'])->name('profile');
-    Route::redirect('/vouchers', '/account/vouchers')->name('vouchers');
-    Route::redirect('/order', '/account/orders')->name('order');
+    // Giỏ hàng
     Route::get('/cart-checkout', fn () => view('customer.cart.index'))->name('cart');
 });
 
