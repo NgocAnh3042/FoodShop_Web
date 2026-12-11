@@ -10,90 +10,46 @@ class ProfileTest extends TestCase
 {
     use RefreshDatabase;
 
-    public function test_profile_page_is_displayed(): void
+    public function test_profile_page_requires_authentication(): void
     {
-        $user = User::factory()->create();
-
-        $response = $this
-            ->actingAs($user)
-            ->get('/profile');
-
-        $response->assertOk();
+        $this->get(route('account.profile'))
+            ->assertRedirect(route('login'));
     }
 
-    public function test_profile_information_can_be_updated(): void
+    public function test_profile_page_displays_authenticated_user_information(): void
     {
-        $user = User::factory()->create();
+        $user = User::factory()->create([
+            'name' => 'Nguyễn Văn An',
+            'email' => 'an@example.com',
+            'phone' => '0901234567',
+            'birth_date' => '2000-05-15',
+        ]);
 
         $response = $this
             ->actingAs($user)
-            ->patch('/profile', [
-                'name' => 'Test User',
-                'email' => 'test@example.com',
-            ]);
+            ->get(route('account.profile'));
 
-        $response
-            ->assertSessionHasNoErrors()
-            ->assertRedirect('/profile');
-
-        $user->refresh();
-
-        $this->assertSame('Test User', $user->name);
-        $this->assertSame('test@example.com', $user->email);
-        $this->assertNull($user->email_verified_at);
+        $response->assertOk()
+            ->assertSee('Nguyễn Văn An')
+            ->assertSee('an@example.com')
+            ->assertSee('0901234567')
+            ->assertSee('15/05/2000')
+            ->assertSee('0901 ••• 567');
     }
 
-    public function test_email_verification_status_is_unchanged_when_the_email_address_is_unchanged(): void
+    public function test_profile_page_handles_missing_optional_fields(): void
     {
-        $user = User::factory()->create();
+        $user = User::factory()->create([
+            'phone' => null,
+            'birth_date' => null,
+        ]);
 
         $response = $this
             ->actingAs($user)
-            ->patch('/profile', [
-                'name' => 'Test User',
-                'email' => $user->email,
-            ]);
+            ->get(route('account.profile'));
 
-        $response
-            ->assertSessionHasNoErrors()
-            ->assertRedirect('/profile');
-
-        $this->assertNotNull($user->refresh()->email_verified_at);
-    }
-
-    public function test_user_can_delete_their_account(): void
-    {
-        $user = User::factory()->create();
-
-        $response = $this
-            ->actingAs($user)
-            ->delete('/profile', [
-                'password' => 'password',
-            ]);
-
-        $response
-            ->assertSessionHasNoErrors()
-            ->assertRedirect('/');
-
-        $this->assertGuest();
-        $this->assertNull($user->fresh());
-    }
-
-    public function test_correct_password_must_be_provided_to_delete_account(): void
-    {
-        $user = User::factory()->create();
-
-        $response = $this
-            ->actingAs($user)
-            ->from('/profile')
-            ->delete('/profile', [
-                'password' => 'wrong-password',
-            ]);
-
-        $response
-            ->assertSessionHasErrorsIn('userDeletion', 'password')
-            ->assertRedirect('/profile');
-
-        $this->assertNotNull($user->fresh());
+        $response->assertOk()
+            ->assertSee('chưa có ngày sinh')
+            ->assertSee('Chưa cập nhật');
     }
 }

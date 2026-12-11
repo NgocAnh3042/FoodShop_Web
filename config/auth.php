@@ -1,6 +1,6 @@
 <?php
 
-use App\Models\User;
+use App\Auth\SessionApiUserProvider;
 
 return [
 
@@ -62,15 +62,10 @@ return [
     */
 
     'providers' => [
+        // Đọc user đã đăng nhập từ session API thay vì Eloquent DB
         'users' => [
-            'driver' => 'eloquent',
-            'model' => env('AUTH_MODEL', User::class),
+            'driver' => 'session_api',
         ],
-
-        // 'users' => [
-        //     'driver' => 'database',
-        //     'table' => 'users',
-        // ],
     ],
 
     /*

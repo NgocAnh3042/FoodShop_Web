@@ -5,6 +5,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="csrf-token" content="{{ csrf_token() }}">
+    @auth
+        <meta name="auth-authenticated" content="1">
+    @endauth
 
     <title>{{ $title ? $title . ' | ' : '' }}Quản trị {{ config('app.name', 'FoodHub') }}</title>
 

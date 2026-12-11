@@ -7,11 +7,21 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Option extends Model
 {
-    protected $guarded = [];
+    protected $fillable = [
+        'option_group_id',
+        'name',
+        'extra_price',
+        'is_available',
+        'sort_order',
+    ];
 
     protected function casts(): array
     {
-        return ['is_available' => 'boolean', 'extra_price' => 'integer'];
+        return [
+            'extra_price' => 'decimal:2',
+            'is_available' => 'boolean',
+            'sort_order' => 'integer',
+        ];
     }
 
     public function group(): BelongsTo

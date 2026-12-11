@@ -2,11 +2,16 @@
 
 namespace App\Http\Controllers\Customer;
 
+use App\Exceptions\ShopApiException;
 use App\Http\Controllers\Controller;
+use App\Services\CustomerOrderService;
 use Illuminate\Http\Request;
+use Illuminate\Support\Facades\Auth;
 
 class AccountController extends Controller
 {
+    use HandlesApiAuthExpiry;
+
     public function profile(Request $request)
     {
         return view('customer.profile.show', [
@@ -28,10 +33,25 @@ class AccountController extends Controller
         ]);
     }
 
-    public function addresses(Request $request)
+    public function addresses(Request $request, CustomerOrderService $orderService)
     {
+        $addresses = [];
+        $apiError = null;
+
+        try {
+            $addresses = $orderService->addresses();
+        } catch (ShopApiException $exception) {
+            if ($exception->isUnauthorized()) {
+                return $this->handleApiUnauthorized($request);
+            }
+
+            $apiError = $exception->apiMessage;
+        }
+
         return view('customer.profile.addresses', [
             'user' => $request->user(),
+            'addresses' => $addresses,
+            'apiError' => $apiError,
         ]);
     }
 

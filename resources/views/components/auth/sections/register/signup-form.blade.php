@@ -1,109 +1,49 @@
-<form class="space-y-4" onsubmit="event.preventDefault();">
-    <!-- Họ và tên -->
+<form class="space-y-4" id="firebase-register-form" method="POST" action="{{ route('register') }}" data-session-url="{{ route('register') }}">
+    @csrf
+
     <div>
-        <label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="fullname">
-            Họ và tên <span class="text-primary">*</span>
-        </label>
-        <div class="relative">
-            <span
-                class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">person</span>
-            <input
-                class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all"
-                id="fullname" placeholder="Nguyễn Văn An" type="text" value="Nguyễn Văn An" />
-        </div>
+        <label class="mb-1.5 block font-label-md text-on-surface font-semibold" for="register-name">Họ và tên</label>
+        <input class="w-full rounded-xl bg-surface-container-low px-4 py-3 text-on-surface focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary/40"
+            id="register-name" name="name" autocomplete="name" maxlength="160" placeholder="Nguyễn Văn An" required />
     </div>
-    <!-- Số điện thoại & OTP Section -->
-    <div class="space-y-2.5">
-        <div>
-            <label class="block font-label-md text-label-md text-on-surface font-semibold mb-1.5" for="phone">
-                Số điện thoại <span class="text-primary">*</span>
-            </label>
-            <div class="flex gap-2">
-                <div class="relative flex-1">
-                    <span
-                        class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">smartphone</span>
-                    <input
-                        class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all"
-                        id="phone" placeholder="0912 345 678" type="tel" value="0912 345 678" />
-                </div>
-                <button
-                    class="px-4 py-2.5 rounded-xl bg-primary-fixed text-primary font-label-md text-label-md font-bold whitespace-nowrap hover:bg-primary hover:text-on-primary active:scale-95 transition-all shadow-sm flex items-center gap-1.5"
-                    id="btn-otp" type="button">
-                    <span class="material-symbols-outlined text-[18px]">cached</span>
-                    <span>Đã gửi OTP (59s)</span>
-                </button>
-            </div>
-        </div>
-        <!-- OTP Input (6 chữ số) -->
-        <div>
-            <div class="flex items-center justify-between mb-1.5">
-                <label class="font-label-md text-label-md text-on-surface font-semibold" for="otp-code">
-                    Mã xác thực OTP (6 chữ số) <span class="text-primary">*</span>
-                </label>
-                <span class="font-label-sm text-label-sm text-primary font-medium cursor-pointer hover:underline">Gửi
-                    lại qua Zalo?</span>
-            </div>
-            <div class="grid grid-cols-6 gap-2">
-                <input
-                    class="text-center py-2.5 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm font-bold text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all"
-                    maxlength="1" type="text" value="8" />
-                <input
-                    class="text-center py-2.5 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm font-bold text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all"
-                    maxlength="1" type="text" value="6" />
-                <input
-                    class="text-center py-2.5 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm font-bold text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all"
-                    maxlength="1" type="text" value="2" />
-                <input
-                    class="text-center py-2.5 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm font-bold text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all"
-                    maxlength="1" type="text" value="9" />
-                <input
-                    class="text-center py-2.5 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm font-bold text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all"
-                    maxlength="1" placeholder="•" type="text" />
-                <input
-                    class="text-center py-2.5 rounded-xl bg-surface-container-low font-headline-sm text-headline-sm font-bold text-on-surface focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all"
-                    maxlength="1" placeholder="•" type="text" />
-            </div>
-        </div>
-    </div>
-    <!-- Mật khẩu -->
+
     <div>
-        <div class="flex items-center justify-between mb-1.5">
-            <label class="font-label-md text-label-md text-on-surface font-semibold" for="pwd">
-                Mật khẩu <span class="text-primary">*</span>
-            </label>
-            <span class="font-label-sm text-label-sm text-outline">Tối thiểu 8 ký tự</span>
-        </div>
-        <div class="relative">
-            <span
-                class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[20px]">lock</span>
-            <input
-                class="w-full pl-10 pr-10 py-2.5 rounded-xl bg-surface-container-low text-on-surface font-body-md text-body-md focus:outline-none focus:bg-surface-container-lowest focus:shadow-md transition-all"
-                id="pwd" placeholder="Nhập mật khẩu an toàn" type="password" value="AmThucSaiGon@2024" />
-            <button
-                class="absolute right-3.5 top-1/2 -translate-y-1/2 text-outline hover:text-on-surface focus:outline-none"
-                type="button">
-                <span class="material-symbols-outlined text-[20px]">visibility</span>
-            </button>
-        </div>
+        <label class="mb-1.5 block font-label-md text-on-surface font-semibold" for="register-email">Email</label>
+        <input class="w-full rounded-xl bg-surface-container-low px-4 py-3 text-on-surface focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary/40"
+            id="register-email" name="email" type="email" autocomplete="email" maxlength="255" placeholder="email@domain.com" required />
     </div>
-    <!-- SPECIAL SECTION: "Bạn có mã quán không?" (Interactive 3-State Showcase) -->
-    <x-auth.sections.register.referral-box />
-    <!-- Terms & Conditions -->
-    <div class="flex items-start gap-2.5 pt-1">
-        <input checked="" class="mt-0.5 w-4 h-4 rounded text-primary focus:ring-0 accent-primary cursor-pointer"
-            id="terms" type="checkbox" />
-        <label class="font-body-sm text-body-sm text-on-surface-variant leading-snug cursor-pointer" for="terms">
-            Tôi đồng ý với <a class="font-label-sm text-label-sm font-bold text-primary hover:underline"
-                href="#">Điều khoản dịch vụ</a> và <a
-                class="font-label-sm text-label-sm font-bold text-primary hover:underline" href="#">Chính sách bảo
-                mật</a> của FoodHub Vietnam.
-        </label>
+
+    <div>
+        <label class="mb-1.5 block font-label-md text-on-surface font-semibold" for="register-phone">Số điện thoại <span class="font-normal text-outline">(không bắt buộc)</span></label>
+        <input class="w-full rounded-xl bg-surface-container-low px-4 py-3 text-on-surface focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary/40"
+            id="register-phone" name="phone" type="tel" autocomplete="tel" maxlength="32" placeholder="0912 345 678" />
     </div>
-    <!-- Primary CTA Button -->
-    <button
-        class="w-full py-3.5 px-6 rounded-full bg-primary hover:bg-primary-container text-on-primary font-headline-sm text-headline-sm font-extrabold shadow-md hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all flex items-center justify-center gap-2"
-        type="submit">
-        <span>Đăng ký và nhận quà ngay</span>
-        <span class="text-xl">🎁</span>
+
+    <div>
+        <label class="mb-1.5 block font-label-md text-on-surface font-semibold" for="register-password">Mật khẩu <span class="font-normal text-outline">(ít nhất 8 ký tự)</span></label>
+        <input class="w-full rounded-xl bg-surface-container-low px-4 py-3 text-on-surface focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary/40"
+            id="register-password" name="password" type="password" autocomplete="new-password" minlength="8" required />
+    </div>
+
+    <div>
+        <label class="mb-1.5 block font-label-md text-on-surface font-semibold" for="register-password-confirmation">Nhập lại mật khẩu</label>
+        <input class="w-full rounded-xl bg-surface-container-low px-4 py-3 text-on-surface focus:bg-surface-container-lowest focus:outline-none focus:ring-2 focus:ring-primary/40"
+            id="register-password-confirmation" name="password_confirmation" type="password" autocomplete="new-password" minlength="8" required />
+    </div>
+
+    <div class="flex items-start gap-2 pt-1">
+        <input class="mt-1 h-4 w-4 accent-primary" id="register-terms" type="checkbox" required />
+        <label class="text-sm text-on-surface-variant" for="register-terms">Tôi đồng ý với điều khoản dịch vụ và chính sách bảo mật của FoodHub.</label>
+    </div>
+
+    <p id="register-error" class="hidden rounded-xl bg-error-container px-4 py-3 text-sm text-on-error-container" role="alert" aria-live="polite"></p>
+    <p id="register-info" class="hidden rounded-xl bg-primary-fixed px-4 py-3 text-sm text-on-surface" role="status" aria-live="polite"></p>
+
+    <button id="register-submit" class="flex w-full items-center justify-center gap-2 rounded-full bg-primary px-6 py-3.5 font-bold text-on-primary shadow-md transition hover:bg-primary-container disabled:cursor-wait disabled:opacity-60" type="submit">
+        <span id="register-submit-label">Tạo tài khoản</span>
     </button>
 </form>
+
+@push('scripts')
+    @vite('resources/js/firebase-register.js')
+@endpush

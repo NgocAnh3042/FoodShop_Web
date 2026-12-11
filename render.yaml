@@ -1,0 +1,42 @@
+services:
+  - type: web
+    name: foodhub-web
+    runtime: docker
+    region: singapore
+    plan: free
+    healthCheckPath: /up
+    envVars:
+      - key: APP_NAME
+        value: FoodHub
+      - key: APP_ENV
+        value: production
+      - key: APP_DEBUG
+        value: "false"
+      - key: APP_KEY
+        sync: false
+      - key: APP_URL
+        sync: false
+      - key: API_BASE_URL
+        sync: false
+      - key: API_TIMEOUT
+        value: "15"
+      - key: API_AUTH_TIMEOUT
+        value: "60"
+      - key: SESSION_DRIVER
+        value: file
+      - key: SESSION_SECURE_COOKIE
+        value: "true"
+      - key: CACHE_STORE
+        value: file
+      - key: QUEUE_CONNECTION
+        value: sync
+      - key: LOG_CHANNEL
+        value: stderr
+      - key: VITE_FIREBASE_API_KEY
+        sync: false
+      - key: VITE_FIREBASE_AUTH_DOMAIN
+        value: dacs3-anchin-go.firebaseapp.com
+      - key: VITE_FIREBASE_PROJECT_ID
+        value: dacs3-anchin-go
+      - key: VITE_FIREBASE_APP_ID
+        sync: false

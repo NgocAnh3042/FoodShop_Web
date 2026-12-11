@@ -8,16 +8,36 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Driver extends Model
 {
-    protected $guarded = [];
+    protected $fillable = [
+        'user_id',
+        'vehicle_type',
+        'vehicle_model',
+        'license_plate',
+        'work_status',
+        'approval_status',
+        'approved_by_user_id',
+        'approved_at',
+        'rating_avg',
+        'completed_trips',
+    ];
+
+    protected function casts(): array
+    {
+        return [
+            'approved_at' => 'datetime',
+            'rating_avg' => 'float',
+            'completed_trips' => 'integer',
+        ];
+    }
 
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class);
     }
 
-    public function store(): BelongsTo
+    public function approvedBy(): BelongsTo
     {
-        return $this->belongsTo(Store::class); // chỉ có khi type = store
+        return $this->belongsTo(User::class, 'approved_by_user_id');
     }
 
     public function deliveries(): HasMany

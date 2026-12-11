@@ -1,46 +1,29 @@
-<x-guest-layout>
-    <!-- Session Status -->
-    <x-auth-session-status class="mb-4" :status="session('status')" />
+<x-auth-layout title="Đăng nhập">
+    <div class="flex flex-col w-full py-8 md:py-12 px-4 sm:px-6 lg:px-10 max-w-7xl mx-auto">
+        <div class="relative w-full">
+            <div
+                class="absolute -top-12 -left-12 w-96 h-96 bg-primary-fixed/30 rounded-full blur-3xl pointer-events-none -z-10">
+            </div>
+            <div
+                class="absolute top-1/2 -right-20 w-80 h-80 bg-secondary-container/20 rounded-full blur-3xl pointer-events-none -z-10">
+            </div>
 
-    <form method="POST" action="{{ route('login') }}">
-        @csrf
-        <!-- Email Address -->
-        <div>
-            <x-input-label for="email" :value="__('Email')" />
-            <x-text-input id="email" class="block mt-1 w-full" type="email" name="email" :value="old('email')" required autofocus autocomplete="username" />
-            <x-input-error :messages="$errors->get('email')" class="mt-2" />
+            <div
+                class="w-full bg-surface-container-lowest rounded-3xl shadow-[0_12px_40px_-6px_rgba(163,57,0,0.08),0_4px_16px_-2px_rgba(31,27,23,0.04)] overflow-hidden grid grid-cols-1 lg:grid-cols-12 min-h-[680px]">
+                <div class="lg:col-span-7 p-6 sm:p-10 lg:p-12 xl:p-14 flex flex-col justify-between">
+                    <div>
+                        <x-auth.sections.login.intro />
+                        <x-auth.sections.login.login-form />
+                        <x-auth.sections.login.social-login />
+                    </div>
+
+                    <x-auth.sections.login.register-note />
+                </div>
+
+                <x-auth.sections.login.promo-panel />
+            </div>
+
+            <x-auth.sections.login.trust-strip />
         </div>
-
-        <!-- Password -->
-        <div class="mt-4">
-            <x-input-label for="password" :value="__('Password')" />
-
-            <x-text-input id="password" class="block mt-1 w-full"
-                            type="password"
-                            name="password"
-                            required autocomplete="current-password" />
-
-            <x-input-error :messages="$errors->get('password')" class="mt-2" />
-        </div>
-
-        <!-- Remember Me -->
-        <div class="block mt-4">
-            <label for="remember_me" class="inline-flex items-center">
-                <input id="remember_me" type="checkbox" class="rounded border-gray-300 text-indigo-600 shadow-sm focus:ring-indigo-500" name="remember">
-                <span class="ms-2 text-sm text-gray-600">{{ __('Remember me') }}</span>
-            </label>
-        </div>
-
-        <div class="flex items-center justify-end mt-4">
-            @if (Route::has('password.request'))
-                <a class="underline text-sm text-gray-600 hover:text-gray-900 rounded-md focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-indigo-500" href="{{ route('password.request') }}">
-                    {{ __('Forgot your password?') }}
-                </a>
-            @endif
-
-            <x-primary-button class="ms-3">
-                {{ __('Log in') }}
-            </x-primary-button>
-        </div>
-    </form>
-</x-guest-layout>
+    </div>
+</x-auth-layout>

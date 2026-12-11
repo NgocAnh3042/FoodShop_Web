@@ -1,11 +1,11 @@
-<x-customer-layout>
+<x-customer-layout title="Khuyến mãi & Voucher">
     {{-- thanh thông báo + đếm ngược --}}
     <x-customer.sections.deals.deals-ticker />
-    <x-customer.sections.deals.deals_hero />
-    <x-customer.sections.deals.deals-filter />
+    <x-customer.sections.deals.deals_hero :vouchers-count="$vouchers->count()" :stores-count="$storesCount" :hero-voucher="$heroVoucher" :hero-dish="$heroDish" />
+    <x-customer.sections.deals.deals-filter :vouchers-count="$vouchers->count()" />
     <div class="max-w-7xl mx-auto px-gutter w-full py-8 flex flex-col gap-12">
-        <x-customer.sections.deals.voucher />
-        <x-customer.sections.deals.combo />
+        <x-customer.sections.deals.voucher :vouchers="$vouchers" />
+        <x-customer.sections.deals.combo :dishes="$comboDishes" />
         <x-customer.sections.deals.rewards-tiers />
         <x-customer.sections.deals.partner-strip />
     </div>
@@ -13,7 +13,9 @@
         <script>
             // Sao chép mã
             function copyCode(btn, code) {
-                navigator.clipboard.writeText(code);
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText(code).catch(() => {});
+                }
                 const originalText = btn.innerText;
                 btn.innerText = "Đã chép!";
                 btn.classList.add("bg-tertiary");
@@ -25,12 +27,15 @@
 
             // Lưu voucher
             function claimVoucher(button, code) {
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText(code).catch(() => {});
+                }
                 button.disabled = true;
-                button.innerHTML = '<span class="material-symbols-outlined text-sm">check</span><span>Đã lưu</span>';
+                button.innerHTML = '<span class="material-symbols-outlined text-sm">check</span><span>Đã sao chép</span>';
                 button.classList.remove("bg-primary", "bg-tertiary", "bg-secondary-container", "bg-primary-container",
                     "bg-tertiary-container", "bg-secondary");
                 button.classList.add("bg-surface-container-highest", "text-on-surface-variant", "cursor-default");
-                showToast(`Đã lưu thành công mã ${code} vào kho voucher của bạn!`);
+                showToast(`Đã sao chép mã ${code}!`);
             }
 
             // Thêm combo vào giỏ
@@ -38,7 +43,7 @@
                 const originalIcon = button.innerHTML;
                 button.innerHTML = '<span class="material-symbols-outlined text-xl">check</span>';
                 button.classList.add("bg-tertiary");
-                showToast(`Đã thêm combo "${name}" (${price}) vào giỏ hàng!`);
+                showToast(`Đã chọn món "${name}" (${price})!`);
                 setTimeout(() => {
                     button.innerHTML = originalIcon;
                     button.classList.remove("bg-tertiary");

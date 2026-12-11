@@ -5,13 +5,16 @@ namespace App\Models;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
-use Illuminate\Database\Eloquent\SoftDeletes;
 
 class Merchant extends Model
 {
-    use SoftDeletes;
-
-    protected $guarded = []; // TODO: siết lại bằng $fillable khi làm form thật
+    protected $fillable = [
+        'owner_user_id',
+        'brand_name',
+        'hotline',
+        'description',
+        'status',
+    ];
 
     public function owner(): BelongsTo
     {
@@ -21,5 +24,10 @@ class Merchant extends Model
     public function stores(): HasMany
     {
         return $this->hasMany(Store::class);
+    }
+
+    public function scopeActive($query)
+    {
+        return $query->where('status', 'active');
     }
 }

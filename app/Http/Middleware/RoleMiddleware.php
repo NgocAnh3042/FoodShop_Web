@@ -17,7 +17,7 @@ class RoleMiddleware
 
         // 2. So sánh role của user với role mà route yêu cầu
         // (Sử dụng ->value vì cột role dùng Enum)
-        if ($request->user()->role->value !== $role) {
+        if ($request->user()->role?->value !== $role) {
             // Cố tình gõ URL trái phép -> Chặn ngay, báo lỗi 403 (Hoặc redirect về trang chủ kèm thông báo)
             abort(403, 'Bạn không có quyền truy cập vào khu vực này.');
         }

@@ -6,9 +6,11 @@
 .phpactor.json
 .phpunit.result.cache
 /.fleet
+/.codex/
 /.idea
 /.nova
 /.phpunit.cache
+/.certs/
 /.vscode
 /.zed
 /auth.json

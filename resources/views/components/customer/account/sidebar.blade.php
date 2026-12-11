@@ -45,7 +45,7 @@
         @foreach ($items as $item)
             @php
                 $active = request()->routeIs($item['route'])
-                    || ($item['route'] === 'account.vouchers' && request()->routeIs('account'));
+                    || ($item['route'] === 'account.profile' && request()->routeIs('account'));
             @endphp
             <a href="{{ route($item['route']) }}"
                 @if ($active) aria-current="page" @endif

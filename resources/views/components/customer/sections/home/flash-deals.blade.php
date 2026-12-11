@@ -1,3 +1,7 @@
+@props([
+    'flashDeals' => collect(),
+])
+
 <section class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
     <div
         class="bg-gradient-to-r from-amber-700 via-orange-600 to-amber-500 rounded-3xl p-6 md:p-10 text-white relative overflow-hidden shadow-xl">
@@ -18,9 +22,8 @@
                     <span class="text-xs uppercase font-extrabold tracking-wider text-amber-200">Chớp Nhoáng Giờ
                         Vàng</span>
                 </div>
-                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Combo Siêu Giảm Đến 50%</h2>
-                <p class="text-sm text-white/90">Số lượng có hạn, làm mới thực đơn ưu đãi mỗi ngày vào lúc 11:30 &amp;
-                    18:00</p>
+                <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Món Ngon Nổi Bật &amp; Giá Tốt Hôm Nay</h2>
+                <p class="text-sm text-white/90">Tuyển chọn những món được yêu thích và ưu đãi mới nhất từ các quán đối tác</p>
             </div>
 
             <!-- Bộ đếm ngược thời gian -->
@@ -37,28 +40,36 @@
             </div>
         </div>
 
-        <!-- Danh sách các Thẻ Deal (Sử dụng component con hoặc viết trực tiếp) -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
-
-            <x-customer.cards.flash-deal-card
-                image="https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&q=80&w=600"
-                discount="-45%" remaining="Còn 8 suất" title="Combo Gà Cay Giòn Rụm + Khoai Tây Lắc"
-                desc="Gà Rán Chivago • 4 miếng gà sốt cay ngọt & khoai tây" price="89.000đ" oldPrice="165.000đ"
-                percent="78%" />
-
-            <x-customer.cards.flash-deal-card
-                image="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&q=80&w=600"
-                discount="-35%" remaining="Còn 12 suất" title="Bún Bò Huế Đặc Biệt + Trà Tắc Khổng Lồ"
-                desc="Bún Bò O Phượng • Nạm bò, giò gân, chả cua Huế" price="65.000đ" oldPrice="99.000đ"
-                percent="60%" />
-
-            <x-customer.cards.flash-deal-card
-                image="https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&q=80&w=600"
-                discount="Mua 1 Tặng 1" remaining="Còn 25 suất" title="Trà Sữa Trân Châu Hoàng Kim (Size L)"
-                desc="KOI Thé Signature • Tặng kèm 01 Lục Trà Macchiato" price="68.000đ" oldPrice="136.000đ"
-                percent="89%" />
-
-        </div>
+        @if ($flashDeals->isEmpty())
+            <div class="relative z-10 rounded-2xl bg-white/15 backdrop-blur-md p-8 text-center">
+                <p class="font-bold text-lg">Chưa có món nổi bật nào khả dụng.</p>
+                <a href="{{ route('menu') }}" class="inline-flex items-center gap-1 mt-3 px-4 py-2 rounded-full bg-white text-orange-700 font-semibold text-sm">
+                    Khám phá thực đơn
+                </a>
+            </div>
+        @else
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 relative z-10">
+                @foreach ($flashDeals as $dish)
+                    @php
+                        $price = (float) $dish->price;
+                        $orig = $dish->original_price !== null ? (float) $dish->original_price : null;
+                        $hasDiscount = $orig !== null && $orig > $price && $orig > 0;
+                        $discountPct = $hasDiscount ? '-'.round((($orig - $price) / $orig) * 100).'%' : null;
+                        $remaining = $dish->stock_quantity !== null ? 'Còn '.$dish->stock_quantity.' suất' : ($dish->prep_minutes ? $dish->prep_minutes.' phút' : null);
+                        $descText = trim(($dish->store?->name ? $dish->store->name.' • ' : '').($dish->description ?: ($dish->category?->name ?? 'Món đặc sắc tại quán')));
+                    @endphp
+                    <x-customer.cards.flash-deal-card
+                        :image="$dish->image_url ?? ''"
+                        :discount="$discountPct"
+                        :remaining="$remaining"
+                        :title="$dish->name"
+                        :desc="$descText"
+                        :price="number_format($price, 0, ',', '.').'đ'"
+                        :old-price="$hasDiscount ? number_format($orig, 0, ',', '.').'đ' : null"
+                        :href="route('shop.show', $dish->store_id)" />
+                @endforeach
+            </div>
+        @endif
     </div>
 </section>
 

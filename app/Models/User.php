@@ -15,8 +15,8 @@ class User extends Authenticatable
     use HasFactory, Notifiable;
 
     protected $fillable = [
-        'name', 'phone', 'email', 'password', 'role', 'avatar_path', 'status',
-        'phone_verified_at', 'email_verified_at',
+        'firebase_uid', 'name', 'phone', 'email', 'role', 'avatar_url', 'status', 'last_login_at',
+        'birth_date', 'password', 'email_verified_at', 'phone_verified_at',
     ];
 
     protected $hidden = ['password', 'remember_token'];
@@ -24,11 +24,12 @@ class User extends Authenticatable
     protected function casts(): array
     {
         return [
+            'last_login_at' => 'datetime',
             'email_verified_at' => 'datetime',
             'phone_verified_at' => 'datetime',
-            'last_login_at'     => 'datetime',
-            'password'          => 'hashed',
-            'role'              => UserRole::class,
+            'birth_date' => 'date',
+            'password' => 'hashed',
+            'role' => UserRole::class,
         ];
     }
 
@@ -42,6 +43,7 @@ class User extends Authenticatable
             if (strlen($phone) < 7) {
                 return $phone;
             }
+
             return substr($phone, 0, 4).' ••• '.substr($phone, -3);
         });
     }
