@@ -19,7 +19,6 @@ php artisan config:clear
 if [ -n "${APP_KEY:-}" ]; then
     php artisan config:cache
     php artisan route:cache
-    php artisan view:cache
 fi
 
 exec apache2-foreground
