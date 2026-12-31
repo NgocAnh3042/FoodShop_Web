@@ -52,7 +52,7 @@
                     class="relative w-64 md:w-72 rounded-3xl overflow-hidden shadow-2xl ring-8 ring-white/10 bg-surface-container-highest">
                     <img class="w-full h-auto object-cover"
                         data-alt="Modern smartphone screen displaying the FoodHub food delivery mobile app interface showing colorful restaurant food list and discount banners"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqkOcRlAYSIoEw2tOGepJaLIIyzK4ATJdTOram7PT3_3lFHLXaCPd6m22OAFKMTvXFy9JZmnRf2iY_bJcbWzDwThqW1Nh1HRVCv2_SJ0EbnfS388mol-dDsoRk5V9dC0iGWMjGpRViVz_PbN17XDMuCjfkM9HBLh1Suzh5VB8qHKi2ZnrtI1T68BWWLQEoFofwYufOwylOiYnD5ertIu1EvLeckShzo62Psx4eoQxhrSWkhBzit4tDhw" />
+                        src="{{ asset('images/placeholders/promo.svg') }}" />
                 </div>
             </div>
         </div>

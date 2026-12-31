@@ -11,8 +11,12 @@ use App\Http\Controllers\Customer\MenuController;
 use App\Http\Controllers\Customer\OrderController;
 use App\Http\Controllers\Customer\PaymentController;
 use App\Http\Controllers\Customer\ShopController;
+use App\Http\Controllers\Admin;
+use App\Http\Controllers\Seller;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Driver;
+
+Route::get('/healthz', fn () => response()->json(['status' => 'ok'], 200))->name('healthz');
 
 Route::get('/dashboard', fn (Request $request) => redirect()->route($request->user()->role->homeRoute()))
     ->middleware(['auth', 'verified'])
@@ -34,6 +38,7 @@ Route::middleware('auth')->group(function () {
 
     Route::prefix('account')->name('account.')->group(function () {
         Route::get('/profile', [AccountController::class, 'profile'])->name('profile');
+        Route::patch('/profile', [AccountController::class, 'updateProfile'])->name('profile.update');
         Route::get('/orders', [OrderController::class, 'index'])->name('orders');
         Route::get('/orders/{id}', [OrderController::class, 'show'])->whereNumber('id')->name('orders.show');
         Route::post('/orders/{id}/cancel', [OrderController::class, 'cancel'])->whereNumber('id')->name('orders.cancel');
@@ -80,21 +85,42 @@ Route::get('/menu', [MenuController::class, 'index'])->name('menu');
 
 // Seller (Người bán / Chủ quán)
 Route::prefix('seller')->name('seller.')->middleware(['auth', 'role:seller'])->group(function () {
-    Route::get('/', fn () => view('seller.dashboard'))->name('dashboard');
-    Route::get('/orders', fn () => view('seller.orders.index'))->name('orders.index');
-    Route::get('/products', fn () => view('seller.products.index'))->name('products.index');
+    Route::get('/', [Seller\DashboardController::class, 'index'])->name('dashboard');
+    Route::get('/orders', [Seller\OrderController::class, 'index'])->name('orders.index');
+    Route::get('/orders/poll', [Seller\OrderController::class, 'poll'])->name('orders.poll');
+    Route::patch('/orders/{orderId}', [Seller\OrderController::class, 'updateStatus'])->whereNumber('orderId')->name('orders.update');
+    Route::get('/products', [Seller\ProductController::class, 'index'])->name('products.index');
+    Route::post('/products', [Seller\ProductController::class, 'store'])->name('products.store');
+    Route::put('/products/{dishId}', [Seller\ProductController::class, 'update'])->whereNumber('dishId')->name('products.update');
+    Route::patch('/products/{dishId}/availability', [Seller\ProductController::class, 'toggle'])->whereNumber('dishId')->name('products.toggle');
+    Route::delete('/products/{dishId}', [Seller\ProductController::class, 'destroy'])->whereNumber('dishId')->name('products.destroy');
+    Route::get('/products/{dishId}/options', [Seller\ProductController::class, 'optionGroups'])->whereNumber('dishId')->name('products.options');
+    Route::put('/products/{dishId}/options', [Seller\ProductController::class, 'saveOptionGroups'])->whereNumber('dishId')->name('products.options.save');
     Route::get('/reports', fn () => view('seller.reports.index'))->name('reports.index');
-    Route::get('/promotions', fn () => view('seller.promotions.index'))->name('promotions.index');
-    Route::get('/reviews', fn () => view('seller.reviews.index'))->name('reviews.index');
-    Route::get('/shop/edit', fn () => view('seller.shop.edit'))->name('shop.edit');
+    Route::get('/promotions', [Seller\PromotionController::class, 'index'])->name('promotions.index');
+    Route::post('/promotions', [Seller\PromotionController::class, 'store'])->name('promotions.store');
+    Route::patch('/promotions/{id}', [Seller\PromotionController::class, 'updateStatus'])->whereNumber('id')->name('promotions.update');
+    Route::delete('/promotions/{id}', [Seller\PromotionController::class, 'destroy'])->whereNumber('id')->name('promotions.destroy');
+    Route::get('/reviews', [Seller\ReviewController::class, 'index'])->name('reviews.index');
+    Route::post('/reviews/{reviewId}/reply', [Seller\ReviewController::class, 'reply'])->whereNumber('reviewId')->name('reviews.reply');
+    Route::get('/shop/edit', [Seller\ShopController::class, 'edit'])->name('shop.edit');
+    Route::put('/shop', [Seller\ShopController::class, 'update'])->name('shop.update');
+    Route::put('/shop/hours', [Seller\ShopController::class, 'updateHours'])->name('shop.hours.update');
+    Route::post('/shop/pause', [Seller\ShopController::class, 'pause'])->name('shop.pause');
     Route::get('/delivery', fn () => view('seller.delivery.index'))->name('delivery.index');
     Route::get('/referrals', fn () => view('seller.referrals.index'))->name('referrals.index');
 });
 
 // Admin
 Route::prefix('admin')->name('admin.')->middleware(['auth', 'role:admin'])->group(function () {
-    Route::get('/', fn () => view('admin.dashboard'))->name('dashboard');
-    Route::get('/partners', fn () => view('admin.partners.index'))->name('partners.index');
+    Route::get('/', [Admin\DashboardController::class, 'index'])->name('dashboard');
+    Route::get('/partners', [Admin\PartnerController::class, 'index'])->name('partners.index');
+    Route::patch('/partners/users/{firebaseUid}', [Admin\PartnerController::class, 'updateUser'])->name('partners.users.update');
+    Route::delete('/partners/users/{firebaseUid}', [Admin\PartnerController::class, 'destroyUser'])->name('partners.users.destroy');
+    Route::get('/promotions', [Admin\PromotionController::class, 'index'])->name('promotions.index');
+    Route::post('/promotions', [Admin\PromotionController::class, 'store'])->name('promotions.store');
+    Route::patch('/promotions/{id}', [Admin\PromotionController::class, 'updateStatus'])->whereNumber('id')->name('promotions.update');
+    Route::delete('/promotions/{id}', [Admin\PromotionController::class, 'destroy'])->whereNumber('id')->name('promotions.destroy');
     Route::get('/drivers', fn () => view('admin.drivers.index'))->name('drivers.index');
     Route::get('/disputes', fn () => view('admin.disputes.index'))->name('disputes.index');
     Route::get('/settings', fn () => view('admin.settings.index'))->name('settings.index');
@@ -107,6 +133,10 @@ Route::middleware(['auth', 'role:driver'])
     ->prefix('driver')->name('driver.')
     ->group(function () {
         Route::get('/', [Driver\DashboardController::class, 'index'])->name('dashboard');
+        Route::get('/orders/available', [Driver\DashboardController::class, 'availableOrders'])->name('orders.available');
+        Route::patch('/availability', [Driver\DashboardController::class, 'toggleAvailability'])->name('availability.update');
+        Route::post('/deliveries/{orderId}/accept', [Driver\DashboardController::class, 'accept'])->name('deliveries.accept');
+        Route::patch('/orders/{orderId}', [Driver\DashboardController::class, 'updateStatus'])->name('orders.update');
     });
 
 require __DIR__.'/auth.php';

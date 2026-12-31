@@ -90,7 +90,7 @@
                             <div class="relative">
                                 <img class="w-11 h-11 rounded-full object-cover shadow-sm"
                                     data-alt="Portrait of Tran Quoc Bao, a clean-cut Vietnamese delivery rider wearing a modern safety helmet and an orange jacket, with a warm confident expression."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtUfMKJ3-gbIHzLwtgBz725CGE4oX5s5u1_h5ZtBhURoo0tcXQkv-rO-hCY94MjLv5EpG73pMMgOYbh1KguJU5iNuF92CnzTjoyokJ1kQVOq3PW6PPugaG5GBeGNug4P2dgHRBVum-N8JMSdYd9PRG4Roa1NkffE94vvqeu2vrf8-L-xWEaLtBgNB90Nz8gdlvObUf6FNmVJiMmSN6ljVUhT9T_DvO-Puvw0gp4r4H" />
+                                    src="{{ asset('images/placeholders/avatar.svg') }}" />
                                 <span
                                     class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-primary ring-2 ring-surface"></span>
                             </div>
@@ -182,7 +182,7 @@
                             <div class="relative">
                                 <img class="w-11 h-11 rounded-full object-cover shadow-sm"
                                     data-alt="Portrait of an energetic Vietnamese young rider Nguyen Van Hung in his twenties smiling outdoors in natural daylight with food delivery gear."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQ1sQ9pFFmgtMgYvi8HobPF2lVjq_Fcau6qlbjQIDFq7i1nWXRqtAdqmrBIj2kBMKaLB0lQQ4Wp1DFlyV7vbmtxMZkE0DUiLqtLzEHIZ8Qh3pMZsNfHyj7OnflLgBLjacHbCtvUE5uURH1my8663FmK6Llfo6Xs_zTRKJ67iOGkPPN6MC6FKVBcD97je9y8YZKQiHhqiIV2By9wspJKchH-COMF0Xa1CgSv1-Ar0se" />
+                                    src="{{ asset('images/placeholders/avatar.svg') }}" />
                                 <span
                                     class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-tertiary ring-2 ring-surface"></span>
                             </div>
@@ -269,7 +269,7 @@
                             <div class="relative">
                                 <img class="w-11 h-11 rounded-full object-cover shadow-sm"
                                     data-alt="Portrait of Le Hoang Long, an experienced Vietnamese rider with a confident look wearing a dark windbreaker outdoors on a city avenue."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoJBZQ49FxYNmOEdw-MPSp-yksSK_VP2K8cLAqQC7ocS8mBDHHhPrbCxut_4IFfKvj6QiHGkSZhsnOBHGW-u6_36BgI-r-YvXC2X7bzk0kXPnyBcyzQ-psqoeEFLVILlTHgzjRFZEKg0KNc5FkTTPxjSPOYs-S6opZ7hbiSPG2z8rHu5fQS1NmQstb_TwlTIqdg6IUWq1UrriVll-XhHVJt9tVFY3FEUahiMkc1WHl" />
+                                    src="{{ asset('images/placeholders/avatar.svg') }}" />
                                 <span
                                     class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-primary ring-2 ring-surface"></span>
                             </div>
@@ -359,7 +359,7 @@
                             <div class="relative">
                                 <img class="w-11 h-11 rounded-full object-cover shadow-sm"
                                     data-alt="Portrait of a young male Vietnamese delivery trainee Dang Tuan Kiet smiling enthusiastically in front of an urban city backdrop."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQlTFNPVHdEeo2vYHNPjPJhAl-wnZcfXWNMmfeSd5gtrUh7xwFH0c-vX9CR8RkkamD_9t8IFrOaMvMirwsL68DVObLFTgGtqhDX4YkqqqCSs-TjsYNHNujSfmtifIqyFJLWVEJz-Q5jxeOxDthLShrMmL8mN-s57sm-VLQpqx0k47s8Qdm_qYtJScR9ai1-gG376A6ahAJLalEzyo1SYGSwHZazF6CBvczmjhEm0QI" />
+                                    src="{{ asset('images/placeholders/avatar.svg') }}" />
                                 <span
                                     class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-on-surface-variant ring-2 ring-surface"></span>
                             </div>
@@ -445,7 +445,7 @@
                             <div class="relative">
                                 <img class="w-11 h-11 rounded-full object-cover shadow-sm"
                                     data-alt="Portrait of Pham Van Quy, a middle-aged delivery rider with a serious expression under city overcast lighting."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBE2ecaVzD4Y6Nu-gxSanGr2_5mwXcN3H7ROjbRt1F1_70bf0VIZ6zspGd4rs5rBxtejQXPFCtoGfX08uvOHvpsIjXmbUXvaWnMS2KJY80vcaWigAYIAOMma3Kiv3FHZoMmi1QF8r52TQ6VJBC5YXsU8hLBxLml20qL0IrbSbV-fx8OfLbDiNHAvcZZWucUi1LPDjFxq2wSqUk8N58v5BSMfm6VActV6KW0u6kjYhbU" />
+                                    src="{{ asset('images/placeholders/avatar.svg') }}" />
                                 <span
                                     class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-error ring-2 ring-surface"></span>
                             </div>
@@ -531,7 +531,7 @@
                             <div class="relative">
                                 <img class="w-11 h-11 rounded-full object-cover shadow-sm"
                                     data-alt="Portrait of Vu Duc Trong, a smiling Vietnamese male delivery rider wearing a high-visibility vest standing next to his motorcycle."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVwev-Hu737Ful165NpfUhCNMRiNxOaIIFWZyEp2ZuBXVdvjTJ8UHnTvNkJyYISDCAbkfO_putPDNuWAwwwy4kNsyp9h8sp-orBl7evM7iyjVvbZm6WbHMe4W0jX5_S9R1wONmuohTXfrDAJiUGRHjaBqpy7EHbluZ4lRcavQQCLCXslZCAhzeFMCKMmBCUVlLvzIhOF_VLCg2L6bcNf12nGnjg6QB_wjMUeMy6nLx" />
+                                    src="{{ asset('images/placeholders/avatar.svg') }}" />
                                 <span
                                     class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-outline ring-2 ring-surface"></span>
                             </div>

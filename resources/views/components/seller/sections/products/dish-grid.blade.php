@@ -6,7 +6,7 @@
             <div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container">
                 <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     data-alt="Tô Bún Bò Huế Đặc Biệt đầy đặn nước dùng màu cam đậm sóng sánh, chả cua Huế vàng ruộm, thịt bắp bò hoa thái lát mỏng, giò heo thơm ngon cùng hành hoa thái mỏng trên nền bàn gỗ ấm cúng mang phong cách ẩm thực Cố Đô chất lượng cao."
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSR0NXf7mB0kbCHq-Sr778KhdPiRn6_Xu44DP0n0HQDi-XdtJ61XmDYggjPuORbNS5dqAOZJ-dUoMfpVTZenH5StVv__3PNLiPafcYdGV5qShH_PgBb9ncYmaPVFNS72lfQAGKI5wdK7jeJVt-1BSB5zqjMQL30fZ8FeE5JnVpkxIo5Il4or8hkMhQfJh5zdvRA-ffSBTMFgAz3SDkqjnpFtp6QU-DYewUzhmcAZuD" />
+                    src="{{ asset('images/placeholders/dish.svg') }}" />
                 <div
                     class="absolute top-2 left-2 flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-secondary text-on-secondary font-label-sm text-label-sm shadow-sm">
                     <span class="material-symbols-outlined text-[13px]"
@@ -81,7 +81,7 @@
             <div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container">
                 <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     data-alt="Tô Bún Bò Bắp Cua thơm lừng với những lát bắp bò tươi thái mỏng, chả cua quết vàng tươi nổi bật trên nước dùng ngập ánh sả ớt đỏ cam rực rỡ, kèm đĩa rau sống bắp chuối tươi mát bên cạnh."
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5Zf0q1doKa80tFNzGJMKhCBugNxquodlYqC9CRojcvhRb-wTAKs6fPlFh65KHtxwtJtK1pSO_A14s3az5-bh0QeV77jXnNM_DiGqNTH2h1hdvwPiFwZfOK9M2pjq3scTVuHaluT4pk8x3Jm0i7Wr4UerEeb-q0TF0uJP8qL_mXQWgwKRu3Qn9WVHV0jIkhbVeIBgX80Y0X1QwE5gf0A10rqnw0KkuCTlSW0Aki9sH" />
+                    src="{{ asset('images/placeholders/dish.svg') }}" />
                 <div
                     class="absolute top-2 left-2 flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-secondary-container text-on-secondary-container font-label-sm text-label-sm shadow-sm">
                     <span class="material-symbols-outlined text-[13px]"
@@ -151,7 +151,7 @@
             <div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container">
                 <img class="w-full h-full object-cover grayscale-[30%] group-hover:scale-105 transition-transform duration-300"
                     data-alt="Bát bún giò nạc thơm lừng với khoanh giò heo được ninh nhừ vừa tới, bì giòn thịt mềm, nước dùng trong vắt màu hổ phách, điểm xuyết hành lá và ớt chưng đỏ thắm truyền thống xứ Huế."
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBd4VXL94SNqjUPbNlxbnDZ7O4-5lBSXKRTdAymJKBStFPcm-dFa36yJ0ip9SG9_lOvMaa-WcCDwiFlcCNAZI5fVSJntVdAH4BnjOZgk6ft3VCIu-cZSTu9mSZ6n6eo-4wipz8H0U9H-evPqa_450EnDXjrcORu_4rHMy8VDW5eZCKVKaMyrj8MhOfKh6fvDrmF0eEkuP83hdq6zflDpOQ05BZf_cE8G19IFt4kIvtX" />
+                    src="{{ asset('images/placeholders/dish.svg') }}" />
                 <div
                     class="absolute top-2 left-2 flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-error text-on-error font-label-sm text-label-sm shadow-sm">
                     <span class="material-symbols-outlined text-[13px]">block</span>
@@ -222,7 +222,7 @@
             <div class="relative w-full h-44 rounded-xl overflow-hidden bg-surface-container">
                 <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                     data-alt="Tô Bún Bò Gân Giòn hấp dẫn với những miếng gân bò hoa trong suốt dẻo thơm, điểm xuyết hạt tiêu sọ và hành ngò xanh mướt, nước lèo trong veo phảng phất hương mắm ruốc thanh tao đặc trưng của đất Thần Kinh."
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcySBW3Dpkm0dAVmYIYfK805Nen-kNgsws614JxLF7Bh3koIx6LtVlONWZcfosVlfA3PyS0NQu66yTOUGw3DCHvNz0Iki4lX7iv1OmtsAL7X9feTcxpBROM0fin7txT4XqVCZKKGwU9KeHaAZC_IwqMlsf1sUOS4IlGsXehbtrmtCFEgg-UoYFKDiDMBvEz1krfM6XQMkZ1dAN2ccmSU1r1qzBm-4eelByaNq9T_Wo" />
+                    src="{{ asset('images/placeholders/dish.svg') }}" />
                 <div
                     class="absolute top-2 left-2 flex items-center gap-1 px-space-xs py-0.5 rounded-full bg-surface-container-highest text-on-surface font-label-sm text-label-sm shadow-sm">
                     <span>Món truyền thống</span>

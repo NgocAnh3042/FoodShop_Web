@@ -62,12 +62,12 @@
                                     <div class="w-7 h-7 rounded-lg overflow-hidden shrink-0 shadow-sm">
                                         <img class="w-full h-full object-cover"
                                             data-alt="Close up photograph of a spilled Vietnamese pho noodle soup plastic takeaway box with torn soup bag and wet cardboard packaging on a dining table, natural warm light"
-                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdzIbcDcSovdHQ4MSXrGdNYI95Xp5lE4wgWRbCNlB5HLN9JDccKRoaXuQJh17QOTjbWswZmp9sqJlaFjl6pEXXIPMeiKxA3lrIDE2D-ks62g3Z0mN0AJM9AD7RSEd9WGoQKMhJidmJzvwiMyB62V3rJEsRgIdtPcHpv9UdB6oHwEVGZnfErvh481PqaEDX5BQlVmkpg1_4kNURtvOlFzQBCSAy2I5JnZLoje12xiTx" />
+                                            src="{{ asset('images/placeholders/dish.svg') }}" />
                                     </div>
                                     <div class="w-7 h-7 rounded-lg overflow-hidden shrink-0 shadow-sm">
                                         <img class="w-full h-full object-cover"
                                             data-alt="Paper restaurant food receipt soaked with chili oil and broth, clear readable text of Pho Bo Tai order items"
-                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMzzv_mkXHN-EbsRd2P-7CTSzfCT_KqmIPw8RXWUtn_vdHWj9aBl6P8w7gdeC4h95qIy_AAMjodQVfiqNDwjTy4SU6UlcYPw9apCfq4lyQqRVOq7GmvNULtKqBLDfAVHYSC2uW7iRcFGoqp1N-kzU32lOfms4qZgv-tNcsTUu7ioPofbajYZYs4vZn3qkHNVH5PhwTd_0unE0mYHXGHyUpr6DG0VAWYMq0z1ws6VtH" />
+                                            src="{{ asset('images/placeholders/document.svg') }}" />
                                     </div>
                                     <span class="font-label-sm text-label-sm text-primary font-semibold">+2 ảnh</span>
                                 </div>
@@ -120,7 +120,7 @@
                                     <div class="w-7 h-7 rounded-lg overflow-hidden shrink-0 shadow-sm">
                                         <img class="w-full h-full object-cover"
                                             data-alt="Overhead shot of freshly packed takeout food boxes stacked on restaurant pickup counter ready for delivery driver pickup"
-                                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9_RfkbP1LIL5iPi9ZGPv-E4kLcotsM2PqiQWlxSegzQkXX4InyD0fzagnOwyD4C1AxszPLAmsazozb-0ORp5oBcHGA15kojDgR8WMjm08T2xkFgLN7s1GdI0H68lu4swdAkXa-fGhbSm1m1Fh-qx5KRNRj0k6CUH2fINoIu1ZIr-9XTpQzP0U1537RwHREzOWQpme0CzCfLlKs_CHpOYqnvc6D0N6uqx70ikLd7ku" />
+                                            src="{{ asset('images/placeholders/dish.svg') }}" />
                                     </div>
                                     <span class="font-label-sm text-label-sm text-on-surface-variant">CCTV quán</span>
                                 </div>

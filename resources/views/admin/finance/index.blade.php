@@ -1,25 +1,9 @@
-<x-admin-layout title="Tài chính & đối soát">
-    <div class="flex flex-col w-full">
-        <div class="p-space-lg xl:p-margin flex flex-col gap-space-xl max-w-[1520px] mx-auto w-full">
-
-            <x-admin.sections.finance.header />
-            <x-admin.sections.finance.kpi-cards />
-
-            {{-- Dòng chảy GMV (7/12) và cơ cấu thanh toán (5/12) --}}
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
-                <x-admin.sections.finance.flow-allocation />
-                <x-admin.sections.finance.payment-mix />
-            </div>
-
-            {{-- Bảng kê đối soát đối tác (có bộ lọc và phân trang bên trong) --}}
-            <x-admin.sections.finance.settlement-ledger />
-
-            {{-- Cảnh báo gian lận (7/12) và kê khai thuế (5/12) --}}
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
-                <x-admin.sections.finance.fraud-alerts />
-                <x-admin.sections.finance.tax-compliance />
-            </div>
-
+<x-admin-layout title="Tài chính & Đối soát">
+    <div class="px-space-lg py-space-xl max-w-4xl mx-auto w-full">
+        <div class="rounded-xl bg-surface-container-lowest p-space-xl shadow-sm text-center flex flex-col items-center gap-space-sm">
+            <span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md">Sắp ra mắt</span>
+            <h1 class="font-headline-md text-on-surface">Quản lý tài chính &amp; Đối soát</h1>
+            <p class="font-body-md text-on-surface-variant">Phân hệ này sẽ được kết nối API trong đợt nâng cấp tiếp theo.</p>
         </div>
     </div>
 </x-admin-layout>

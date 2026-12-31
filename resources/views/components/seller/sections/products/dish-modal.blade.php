@@ -24,7 +24,7 @@
                     <div class="w-24 h-24 rounded-lg bg-surface-container overflow-hidden shrink-0">
                         <img class="w-full h-full object-cover"
                             data-alt="Cận cảnh bát bún bò huế thơm phức chuẩn vị với các lớp thịt bò, khoanh giò và chả cua óng ả bắt mắt dưới ánh đèn ấm áp studio ẩm thực."
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaC_5uiBWjdXwbMW1k_PR2TcDUN0Z-jY19eAtaJ0QyRsXGGTDYsTmZVEO8LlpOqYEZ0OSA4Vm3TtG8CkcFJ6mPBbJPwf6YmHgHtsPGdnFEvxjIYcz8irWrILAWapfWa3mvg3pnFk5vNMtzXk6K5MZ07B7yeka8XikPuH2ePVphEcV27YtpF5FaEXkFrqN9E-zukjoBiibCuu6B_YCtFLJz_ir-ID1xIymVl0yr-27B" />
+                            src="{{ asset('images/placeholders/dish.svg') }}" />
                     </div>
                     <div class="flex flex-col gap-space-xs">
                         <div class="flex items-center gap-space-xs">

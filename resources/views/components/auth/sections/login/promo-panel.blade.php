@@ -3,7 +3,7 @@
     <!-- Visual Food Photography Background with Dark Amber Scrim -->
     <div class="absolute inset-0 bg-cover bg-center"
         data-alt="Mouthwatering authentic Vietnamese culinary arrangement, steaming Pho bowl, fresh crispy Banh Mi, golden spring rolls and artisan milk tea on a warm dark wooden tabletop, cinematic lighting, appetizing warm glow with rich textures and bokeh."
-        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCaJc9ovKBIyxeWKWpdOnYofoiWiVv0SrYbTb9na9uOlUJofEChiXWpC2j5uZC5J3flSzrXMZxO_2gzHBKeFnd1Fqmsy5RHuUHKk7y15_gzra3ZCdyqS0-5IpYAqDlyB7X2Kv7w69XycnZ7QEGSm0eOTUxJKIPv__2BrofA0o6Hxt-7aR1IBjWvtA06wvt0w4JtqMIiyYdtTJ2gJP87e3w3x-pg6rbpRGnaX-rkIGxZ')">
+        style="background-image: url('{{ asset('images/placeholders/promo.svg') }}')">
     </div>
     <!-- Subtle warm gradient overlay for high contrast readability -->
     <div
@@ -92,7 +92,7 @@
         <div class="flex items-center gap-3">
             <img class="w-8 h-8 rounded-full object-cover shrink-0 ring-2 ring-white/50"
                 data-alt="Professional headshot of a friendly Vietnamese young adult male marketing professional in a clean office setting, natural warm smile."
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaxOyhv1EOrLovQF4uGFtRLtFaOkkqW8og2VuOsF_UEM_YbUjYWc-ZNU7IMoGFxASADZ9Z4il4p90x6FxE4htOG3VzJKh0Tjau9gsRuBp41-490dvkLzgj90ZAPw5tPl4pvgZVeJs0JplZIfxP3CLbsdVyjwAsbEGZ49g09HUfhGu3qiSkh481Ubu-djtP1wqHlEia34h7Ci9Jt4S8TLkRAT9EvSYmhg_7s2vDDwRw" />
+                src="{{ asset('images/placeholders/avatar.svg') }}" />
             <div class="min-w-0">
                 <p class="font-label-sm text-label-sm font-bold text-white truncate">Lê Minh Tuấn</p>
                 <p class="font-body-sm text-[11px] text-inverse-on-surface/75 truncate">Marketing Lead • Khách hàng thân

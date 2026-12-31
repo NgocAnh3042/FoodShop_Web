@@ -3,7 +3,7 @@
     <div class="w-full md:w-48 h-36 rounded-xl overflow-hidden shrink-0 relative">
         <img class="w-full h-full object-cover"
             data-alt="Traditional steaming bowl of authentic Bun Bo Hue with tender beef shanks, pork knuckle, rich aromatic lemongrass chili broth, fresh Vietnamese herbs and banana blossoms on a dark rustic ceramic table, warm appetizing restaurant lighting."
-            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDVKEwgqX0ymUb3H9r9j9JLOmOOmLcO03A2Vle3XeUA9i8GfyGRHOAijdMYdbPbxqJKoOApqvbY0m7B9EIu8O1P1iQ834R3DGTLGSRW7H2XFIMIgrabooTohalH8jWQsMvTESsEALEQvHlS_XC17PxvjYmDwVI-YFa2P-siMSgSi7df7cxmqN3-Dd99A_MciMVo0NLZMgVNQadBv_8N4IdzzWzFWKk5fHVmlPK94ywE" />
+            src="{{ asset('images/placeholders/dish.svg') }}" />
         <span
             class="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-primary text-on-primary font-label-sm text-label-sm">Best
             Seller</span>

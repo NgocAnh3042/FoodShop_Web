@@ -13,3 +13,6 @@ storage/framework/views/*
 reports
 tests
 .phpunit*
+Bao_cao_*.docx
+GHI_CHU.md
+bao_cao_diagrams

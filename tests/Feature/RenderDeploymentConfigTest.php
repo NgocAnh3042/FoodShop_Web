@@ -10,6 +10,9 @@ class RenderDeploymentConfigTest extends TestCase
     public function test_health_endpoint_returns_ok(): void
     {
         $this->get('/up')->assertOk();
+        $this->get('/healthz')
+            ->assertOk()
+            ->assertJson(['status' => 'ok']);
     }
 
     public function test_login_page_exposes_runtime_firebase_config_meta(): void

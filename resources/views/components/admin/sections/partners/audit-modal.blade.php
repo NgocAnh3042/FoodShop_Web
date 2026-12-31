@@ -88,7 +88,7 @@
                             class="relative w-full h-40 bg-surface-container-high rounded-lg overflow-hidden group cursor-pointer">
                             <img class="w-full h-full object-cover group-hover:scale-105 transition-transform"
                                 data-alt="Official food safety hygiene government certificate document with stamps and seals laid flat under bright office lighting, high resolution scanner quality."
-                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEA5MhxJb_ytE-h1URaOD1tq4ONvAVb4xl4r7DXT1Bgk18tK9Fx6bdWG1a3QLB36rrG77eT6VXYS6ytyIPXpk9plXDmSzuZPPr5eH5wvKYdNr6H9OS06mqnXR8gb5VEIaWezpxGALzITEeoyvIDV4TwMn7GOkS3N-eAoGDQsKDdhZXdyuZ5X5FRVw1MYiatRQsW1JOJmyBiQqn3u8NtVgUQn4XGGeHSuGQGKmlWumI" />
+                                src="{{ asset('images/placeholders/document.svg') }}" />
                             <div
                                 class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity text-white font-label-sm text-label-sm gap-1">
                                 <span class="material-symbols-outlined text-[18px]">zoom_in</span> Xem ảnh gốc HD
@@ -111,7 +111,7 @@
                             class="relative w-full h-40 bg-surface-container-high rounded-lg overflow-hidden group cursor-pointer">
                             <img class="w-full h-full object-cover group-hover:scale-105 transition-transform"
                                 data-alt="Business registration license legal paperwork document stamped by department of planning and investment, crisp high quality archival document."
-                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgiV3sQ-o24ZMcNVF8yS9Cw0s1wVbM5e_p6gXi6_9Rl15Ulahg_FAqe8a_Vitfy6aUG9q3g3JiwCIdxiAhunc49mWaD98pjGbiYFTh7Tzcqak4BYAZxeURoLTSIbA0j4F8JeDmKUAHgx21yFR2eE_JVAbOn_7hf2eUIy30VGigPY-1f7d9qT8olDxTNtaFORIlMTKNDFjTnNyUyl67s0BmrXZbwZ_Zk3Qe5KP5GaD5" />
+                                src="{{ asset('images/placeholders/document.svg') }}" />
                             <div
                                 class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity text-white font-label-sm text-label-sm gap-1">
                                 <span class="material-symbols-outlined text-[18px]">zoom_in</span> Xem ảnh gốc HD
@@ -133,7 +133,7 @@
                             <div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden flex-shrink-0">
                                 <img class="w-full h-full object-cover"
                                     data-alt="Signature loaded Vietnamese banh mi with roasted pate, mayonnaise, layered cold cuts and fragrant cilantro."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDB6nwBlBTu43RvndY6HgqVaOvpCbh_MfaYoK5EI9-RSHtv6XLdrVbX6l7axcgqXHU26GaKtnUWnrK43P1Sct7kR4yGSskGjfo8cMAkGntgYyYtDvmS78tPkHyQmaGgJx0_LWShzS70ZtNWOYoNfeFrJ1ixzpnoWDQcfcOMHFaszwEIlWs-8R-k2RwVwUbCL5Pzj6fyTwJznN6GKJDbRhmTx4b7kaDs78jeCva-272M" />
+                                    src="{{ asset('images/placeholders/dish.svg') }}" />
                             </div>
                             <div class="flex flex-col min-w-0">
                                 <span class="font-label-md text-label-md font-bold text-on-surface truncate">Bánh Mì Đặc
@@ -145,7 +145,7 @@
                             <div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden flex-shrink-0">
                                 <img class="w-full h-full object-cover"
                                     data-alt="Fresh loaf of Vietnamese baguette bread with a jar of rich pate and pork char siu slices on side."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe6ZGxsuF2qOcmAc7ukmIKDjySJ18WPwF8RxIMXGLptFRH7kVa7H5Gm9xrZ97ojdzRztngWsVS7r_05jw1HcEXdHt7j9WcANlPzsrPeNj9tClL33hUIo9KTq0cMyiUe9QUwMiNJysFT6qspJWhJ_VfGtRqA1K87okyGsmE5xCocJg71SE2ctwbuu78i49VVDdbGT1C1555iJE4ja395Jd6VSYG5C2WyyKQwna6xrqF" />
+                                    src="{{ asset('images/placeholders/dish.svg') }}" />
                             </div>
                             <div class="flex flex-col min-w-0">
                                 <span class="font-label-md text-label-md font-bold text-on-surface truncate">Bánh Mì
@@ -157,7 +157,7 @@
                             <div class="w-12 h-12 rounded-lg bg-surface-container overflow-hidden flex-shrink-0">
                                 <img class="w-full h-full object-cover"
                                     data-alt="Traditional Vietnamese iced condensed milk coffee in tall glass with ice cubes."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8Ekj6WOnyDxAunV2gTJ3Ymkknb89UG2KQavIFbS2EKyiKzDBHCqkcvC28zKYghZjw_YdLK8C7TjTfmeETBhnQM8i7h8sBOYrrFNf_qxI8oZGg9yPC-2CZ0T8BxV459waY0I1NSWV4XiqpQLEbmey9qEYcpExGhlv7wBZE66xRVuhtpc-O4A_0Y3QvAIpGI8aHZ2iNh1AlHCY2u8OX1nS9oQyeXHXY2SFHFADoGbYG" />
+                                    src="{{ asset('images/placeholders/dish.svg') }}" />
                             </div>
                             <div class="flex flex-col min-w-0">
                                 <span class="font-label-md text-label-md font-bold text-on-surface truncate">Cà Phê Sữa

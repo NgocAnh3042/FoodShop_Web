@@ -7,7 +7,7 @@
             <div class="lg:col-span-2 flex flex-col gap-space-md">
                 <div class="flex items-center gap-space-sm">
                     <img alt="FoodHub Logo" class="h-7 w-auto object-contain"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9GbLCdxuwwuvrHfFz8bypTzQUSDFnCKYrpP2U_ERQjYNwHNZ8QGrwJGVlqp7ZScy-0rbCjzuZVXMPGDp6-dE8cNtm4gs-tvHBSmDnwgNg-YyGrj2k-6_YOXyvSn-xNVfLiEA3FHcY5lKeouFWvvzovsQqtK2dBnY2HvF3Pyt7mWgxq_Xkw266Leb5sMUwOL-XsxPl1cCCnxDxl1KSV6jk1nIRtaP2KOVuj1a5_4L8jW4EbxiqtzS9sA" />
+                        src="{{ asset('images/placeholders/logo.svg') }}" />
                     <span class="font-headline-md text-headline-md text-primary font-bold">Food<span
                             class="text-secondary-container">Hub</span></span>
                 </div>

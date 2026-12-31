@@ -25,7 +25,7 @@
             <div class="w-36 h-28 rounded-xl overflow-hidden shadow-sm shrink-0">
                 <img class="w-full h-full object-cover transition-transform hover:scale-105 duration-300"
                     data-alt="Close up mouth-watering photo of authentic Hue beef noodle soup (Bun Bo Hue) in a steaming bowl with tender beef shank, fresh herbs, aromatic spicy broth, natural warm lighting, editorial food photography"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRUS9h5uyOPvfAljW2iskJX8_TC7CvjlM7viMksO1MzdjGtcknHO6Fux3S2JjajTZgkbvMt05m_WO-sLjY0idQftXphnVG45FyLWsAekm1PbfGEeElCMKMLl_qSsSTYrVt6UGR4sFWmq6oYuaOS32eaUbTDEhknCKUK3GtqIo-dCaujVDtzrZ5pONHhZ4e06inOeiuL5eq5icucqYVIggNoKSwEzA7_Hq9dApJiV5K" />
+                    src="{{ asset('images/placeholders/dish.svg') }}" />
             </div>
             <div class="flex flex-col gap-1">
                 <div class="flex items-center gap-space-xs">
@@ -166,7 +166,7 @@
             <div class="w-16 h-16 rounded-xl overflow-hidden shadow-sm shrink-0">
                 <img class="w-full h-full object-cover"
                     data-alt="Traditional Vietnamese delicate steamed rice cakes in small ceramic dishes topped with savory dried shrimp flakes and scallion oil, crisp and appetizing"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5xXe_cW9xjBv9LiWvHt7dKMPs6PnwA7vOlmFSueBRhyYa5KtvONdU3UewSwQsm1Y3purcJMkcLsuetaghoJ_pBELd6cKfKHeur6ySJSMhZEYXLum7WhVR2kBSuFOk9m10b6a7rgmBSjUjsX7REPDkgokl2rLf3m46NI4h23v3faDsC-JWdgcnQpD8ptj-f54FaSPqFUKy4_nJl6uigvZlU49PyfLoMMTd9z_BJW7x" />
+                    src="{{ asset('images/placeholders/dish.svg') }}" />
             </div>
             <div class="flex flex-col">
                 <span class="font-label-md text-label-md text-on-surface">Bánh Bèo Chén Nhân Tôm Cháy (Mẹt 10

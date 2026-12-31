@@ -25,8 +25,8 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        // Ép sinh URL HTTPS khi triển khai production sau reverse proxy
-        if (str_starts_with((string) config('app.url'), 'https://')) {
+        // Ép sinh URL HTTPS khi chạy production hoặc APP_URL dùng https
+        if ($this->app->environment('production') || str_starts_with((string) config('app.url'), 'https://')) {
             URL::forceScheme('https');
         }
 

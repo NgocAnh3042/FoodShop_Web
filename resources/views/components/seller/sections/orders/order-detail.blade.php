@@ -85,7 +85,7 @@
             <div class="w-14 h-14 rounded-xl overflow-hidden shrink-0 bg-surface-container-high">
                 <img class="w-full h-full object-cover"
                     data-alt="A steaming hot bowl of traditional Vietnamese Bun Bo Hue spicy beef noodle soup garnished with beef shank, pork knuckle, herbs, and vibrant red chili broth in an artisanal ceramic bowl with warm ambient lighting"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB_CpFm3-B7_c83W0ndIQSFhDe5qoEnmqbiLX-pZz_lUh4f0PRxE9ug3WApJKatj69hVHxaE3rQ17at50yhCFmwqPqPsw5BLW7JU9RgjAtcXERVi6YTTNuwxLH2BV08VWJ4unoRsnT6CRiIs9d-KFTDMNhqY-NDr4Aolsqr21Gp6PPekl1zs5mDuaXcV-yohYpBvIycb_EAKsvuOJtZUoCaSWz8qZcdSidMk2MYq8L" />
+                    src="{{ asset('images/placeholders/dish.svg') }}" />
             </div>
             <div class="flex-1 min-w-0">
                 <div class="flex items-start justify-between gap-space-xs">
@@ -107,7 +107,7 @@
             <div class="w-14 h-14 rounded-xl overflow-hidden shrink-0 bg-surface-container-high">
                 <img class="w-full h-full object-cover"
                     data-alt="Vietnamese stuffed bitter melon soup Canh Kho Qua with minced pork filling in a clear savory broth served in a white bowl with chopped scallions and cilantro on top"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCX1mLLY_ypsoi-5BgXW2Sy-BmgUAQUxGFRTL6lCxzLkINiU2p9d_wWD9g_PbPwzPAuEllpi9T_yPiRZpSGAcoq7wmB9i0kcZW0_Tmiggmw-iGAiXw0kiZEW3BQ98QsixRWf8doSKh7BOJEa-AlyqPStibKxUSHNH7i2N62_8vCUiBn5jSVn1gpAooIfPYhETeIjYaYiCjBiG1V7UWYNzx4z1N4OLgzlpnslEN_DqZO" />
+                    src="{{ asset('images/placeholders/dish.svg') }}" />
             </div>
             <div class="flex-1 min-w-0">
                 <div class="flex items-start justify-between gap-space-xs">
@@ -125,7 +125,7 @@
             <div class="w-14 h-14 rounded-xl overflow-hidden shrink-0 bg-surface-container-high">
                 <img class="w-full h-full object-cover"
                     data-alt="Traditional Royal Hue Herbal Tea Tra Cung Dinh brewed golden yellow in a clear glass teapot with dried herbs, goji berries, and jujube on a dark rustic wooden table"
-                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJjov-uITcQ0S6-M-1wB3J750vqW9yTg51xNYrjgTAbRtTMajGDTlR9qmKAr8uK3wLapZ4J5f6TyOkg9Z-_dUdNX5Mx413ruRhttphsXCxLFmDBbdwcucvuj5axctE0rDztIWElToNMtB2L0Eo0WEzFQEAokIO-odom2vEXQVqlu5188WkMrd0m_NNH1-ToKRKJPVZmbXrB-2E7JvzNlkKnU6zrdMVIY9xTJFEv11b" />
+                    src="{{ asset('images/placeholders/dish.svg') }}" />
             </div>
             <div class="flex-1 min-w-0">
                 <div class="flex items-start justify-between gap-space-xs">

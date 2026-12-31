@@ -27,7 +27,7 @@
         <div
             class="relative w-full h-80 rounded-xl overflow-hidden bg-surface-container flex items-center justify-center shadow-inner">
             <div class="w-full h-full bg-cover bg-center" data-location="District 1, Ho Chi Minh City, Vietnam"
-                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDytCWpD0k9TDjp0wJefPH5BNGyEKQHzHvJfY731vHescpS3jyK8LBkQrRWZoYQ7Fcn6zrqbuDTUfA3aCLck9BP1KTTaabhboM1UueBmAZZz1ZSSCykKrltgaoZMedlmszNFovMsmavInkmojmvQ2STW89YezSdxp9wN3t6TEzUSlXrxn6zFDuk9dqPwb52QhMZKSB3CbHherlHIGhx4MpZjaZ7otOXKBTXEXKGnVT1')">
+                style="background-image: url('{{ asset('images/placeholders/map.svg') }}')">
             </div>
             <!-- Heatmap Overlay Glows & Pins -->
             <div

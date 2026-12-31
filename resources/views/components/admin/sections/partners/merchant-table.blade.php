@@ -45,7 +45,7 @@
                                 class="relative w-12 h-12 rounded-xl overflow-hidden shadow-sm flex-shrink-0 bg-surface-container">
                                 <img class="w-full h-full object-cover group-hover:scale-105 transition-transform"
                                     data-alt="Close up photograph of traditional Vietnamese Hue spicy beef noodle soup bun bo hue with rich red chili broth, tender beef shank slices, and fresh green herbs served in an authentic ceramic bowl, high culinary detail, warm appetizing lighting."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCiq3AxiJaRqUFgKlDktaZSC8l3SrZwC5P6cDufeYwB6FSVM_v8tb1BiJ2RzmUJLx1FuqF75ZR5CUDQIT6iy3dInOgAD7coEoBkk3eW9gPmkbBaYG_BZGyqX07y45kGMIMdnMD_6VRNQZ-xdcwY3rtJ0SjCHnRZ7R6m-NKxuL_IIi6M9yYaYRhRWf7wNVq6vsHaZ5SmF137NFhaJJ1oCKJ93Rw9ovtqIL7-97PEyXqm" />
+                                    src="{{ asset('images/placeholders/store.svg') }}" />
                             </div>
                             <div class="flex flex-col min-w-0">
                                 <div class="flex items-center gap-1.5 flex-wrap">
@@ -143,7 +143,7 @@
                                 class="relative w-12 h-12 rounded-xl overflow-hidden shadow-sm flex-shrink-0 bg-surface-container">
                                 <img class="w-full h-full object-cover group-hover:scale-105 transition-transform"
                                     data-alt="Traditional steaming bowl of Pho Thin Lo Duc with stir fried beef flank, lots of chopped scallions and cilantro, rich aromatic bone broth, cinematic culinary photography, warm soft daylight."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdC9e2m0tm4mog_jNcOhkfql0rLx0Ywtt_g3n0952ouz-n2BbEx_4QfQVDsUmu8yV3O4ZQmHNfGgRBtHR2IT6zcdfxb501AYPQIr2AS8GV0vDrOAR9FEBNiUobrHucrr1sdpqvgQVGlvR-k-vo4RI1C32zxj3aNySYsU3KmSOkkKIbUhxc-fasdCrdqceBQMwJ_r9G8O3XFmDAXyyvScr2GdGQ_9FfZtVPbD24xUPp" />
+                                    src="{{ asset('images/placeholders/store.svg') }}" />
                             </div>
                             <div class="flex flex-col min-w-0">
                                 <div class="flex items-center gap-1.5">
@@ -239,7 +239,7 @@
                                 class="relative w-12 h-12 rounded-xl overflow-hidden shadow-sm flex-shrink-0 bg-surface-container">
                                 <img class="w-full h-full object-cover group-hover:scale-105 transition-transform"
                                     data-alt="Crusty golden Vietnamese banh mi baguette packed generously with rich pate, cold cuts, cured pork belly, cucumber and fresh cilantro on warm rustic wooden cutting board, studio gourmet presentation."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoWNwJoN7n760ay6k9J0r5D2VC0ew18D0k70AdvgioFwlet18teklNuQ7pWba2UbbEQaiaXHUKzMsDfR-lS6_l7OBKmWWYlO-7duv4ADDWAJa6IE0NAgmBEfPzihyP8TwhAHjHZ3jwjrk1CcSx49Uqd5tHLUwENBHxiZHhmFaFyLaM6cpgJNDD_F66-d7sMl2tguRcrcnxbcwZ2l05_wgPm2FjW_6AEfOY3B8YglUG" />
+                                    src="{{ asset('images/placeholders/store.svg') }}" />
                             </div>
                             <div class="flex flex-col min-w-0">
                                 <div class="flex items-center gap-1.5">
@@ -316,7 +316,7 @@
                                 class="relative w-12 h-12 rounded-xl overflow-hidden shadow-sm flex-shrink-0 bg-surface-container">
                                 <img class="w-full h-full object-cover group-hover:scale-105 transition-transform"
                                     data-alt="Vietnamese Com Tam broken rice dish featuring an oversized char-grilled pork chop with lemongrass glaze, steamed egg meatloaf, shredded pork skin, scallion oil, crisp pickled daikon and carrots on porcelain plate."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnNXlJU8eR8pMPwCX4nggnzP5qYm_vDR7aBFIx5PGEVXGZikyX58SAWJcI0WL-s12BtTb1xEwRWIszrZmakwG7ooFrh-SCIjTbXFofUNPUxNBZjxVi8Btyun6NDQDXjr1X7ykG3t1RJop2Xu2KpsQrbVpwKTka8jVRyq06MxYQdd84wi0ozMpMYxZ_c1SmyZ8JnC3cEWjsRoIhk6x9KUpSauphm0-u5B8zt94a6NkR" />
+                                    src="{{ asset('images/placeholders/store.svg') }}" />
                             </div>
                             <div class="flex flex-col min-w-0">
                                 <div class="flex items-center gap-1.5">
@@ -411,7 +411,7 @@
                                 class="relative w-12 h-12 rounded-xl overflow-hidden shadow-sm flex-shrink-0 bg-surface-container">
                                 <img class="w-full h-full object-cover group-hover:scale-105 transition-transform"
                                     data-alt="Traditional Da Nang Mi Quang turmeric yellow flat rice noodles with braised shrimp, pork, roasted peanuts, sesame rice crackers and raw banana flower salad, authentic Vietnamese cuisine."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuBMVayoHiECWArGj4j9jl1URYA0j_eWtnETnfHzkz8ypTSVgBIhlz1ZwHbTfI0NRY-NwcwIww9XvzQEyIQq1KGp7wX_9xuYySxq8UTrq-wWiGvL132c8gHXSzAjsX-YUMJ2X5X4_cGyFc9cxk1jtG2zSkgiuT5OXJ10L-F0myQ-APm6-ZBgwpO2wlAjzbn2L3FQf-z_z1Up7-8UI85ybC1pKvpFjsVskdDIfATesfQC" />
+                                    src="{{ asset('images/placeholders/store.svg') }}" />
                             </div>
                             <div class="flex flex-col min-w-0">
                                 <div class="flex items-center gap-1.5">
@@ -506,7 +506,7 @@
                                 class="relative w-12 h-12 rounded-xl overflow-hidden shadow-sm flex-shrink-0 bg-surface-container opacity-70">
                                 <img class="w-full h-full object-cover grayscale"
                                     data-alt="Iced boba milk tea drinks in plastic takeaway cups with brown sugar syrup drizzles, black tapioca pearls, sweet dessert cafe beverage."
-                                    src="https://lh3.googleusercontent.com/aida-public/AB6AXuDO3jrMqoiQjVlZ3CNWNKmHvKJ7x8ytPG_RX2TclZXmRyeEaBXIfu06qFFdIVEtHvgZwnjfPbD1LW7G4kxRtf4ccBSWzLawgVmwbU7O1QQdgSq_81j33mY4HBh535OS8lrMoG81EuLPvnwVWoIqAIzSxzlWzmUYJDKPcU_wnvODX8KTvVDxvVhbSJnd25Ln2CzRgZ3FVeK4wNV4u-fSdDf5zmPqeMSeIwtkqxaFhCj9" />
+                                    src="{{ asset('images/placeholders/store.svg') }}" />
                             </div>
                             <div class="flex flex-col min-w-0">
                                 <div class="flex items-center gap-1.5">

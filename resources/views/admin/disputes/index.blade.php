@@ -1,17 +1,9 @@
-<x-admin-layout title="Khách hàng & Khiếu nại">
-    <div class="flex flex-col w-full">
-
-        <x-admin.sections.disputes.banner />
-        <x-admin.sections.disputes.kpi-cards />
-        <x-admin.sections.disputes.fraud-alert />
-        <x-admin.sections.disputes.filter-chips />
-
-        {{-- Khung 2 cột: hàng đợi tranh chấp (7/12) và chi tiết ca đang chọn (5/12) --}}
-        <div class="px-space-lg py-space-md grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
-            <x-admin.sections.disputes.queue />
-            <x-admin.sections.disputes.detail-panel />
+<x-admin-layout title="Khiếu nại & Tranh chấp">
+    <div class="px-space-lg py-space-xl max-w-4xl mx-auto w-full">
+        <div class="rounded-xl bg-surface-container-lowest p-space-xl shadow-sm text-center flex flex-col items-center gap-space-sm">
+            <span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md">Sắp ra mắt</span>
+            <h1 class="font-headline-md text-on-surface">Xử lý khiếu nại &amp; Hoàn tiền</h1>
+            <p class="font-body-md text-on-surface-variant">Phân hệ này sẽ được kết nối API trong đợt nâng cấp tiếp theo.</p>
         </div>
-
-        <x-admin.sections.disputes.toast />
     </div>
 </x-admin-layout>

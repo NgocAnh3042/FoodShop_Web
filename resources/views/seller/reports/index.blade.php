@@ -1,21 +1,9 @@
 <x-seller-layout title="Báo cáo doanh thu">
-    <div class="p-space-lg max-w-7xl mx-auto w-full flex flex-col gap-space-lg">
-
-        <x-seller.sections.reports.header />
-        <x-seller.sections.reports.kpi-stats />
-
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg">
-            <x-seller.sections.reports.revenue-chart />
-
-            <div class="lg:col-span-4 flex flex-col gap-space-md">
-                <x-seller.sections.reports.category-breakdown />
-                <x-seller.sections.reports.peak-hours />
-            </div>
+    <div class="px-space-lg py-space-xl max-w-4xl mx-auto w-full">
+        <div class="rounded-xl bg-surface-container-lowest p-space-xl shadow-sm text-center flex flex-col items-center gap-space-sm">
+            <span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md">Sắp ra mắt</span>
+            <h1 class="font-headline-md text-on-surface">Báo cáo tài chính &amp; Đối soát quán</h1>
+            <p class="font-body-md text-on-surface-variant">Phân hệ báo cáo chi tiết sẽ được kết nối API trong đợt nâng cấp tiếp theo.</p>
         </div>
-
-        <x-seller.sections.reports.top-dishes />
-        <x-seller.sections.reports.payout-table />
-        <x-seller.sections.reports.notice-banner />
-
     </div>
 </x-seller-layout>

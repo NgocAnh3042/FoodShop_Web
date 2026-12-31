@@ -35,7 +35,7 @@
 <!-- 2. Interactive Food Card Mockup -->
 <div class="rounded-xl bg-surface-container-lowest overflow-hidden shadow-sm flex flex-col">
 <div class="relative h-36 w-full">
-<div class="bg-cover bg-center w-full h-full" data-alt="Close up photography of steaming Vietnamese hot beef pho noodle soup garnished with fresh scallions, lime slice and fresh chili peppers, warm atmospheric restaurant ambient lighting, rich golden broth, appetizing depth of field." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCkjAA-VXQivMATLToR9h-MmZBLAqQzyC3ZxEcKg-0ThnwX4EjB0O0m6SRvHMgygibQ5sImjCDuHMw8x24Q3-Z79vrUhk_KSPcA-hxhIDee19ZHMH0RQesKaQ6kGLlw7e18QApeQPCFqv23JW0KJ2xNAkACiR0Bb3Q-crA7t1CF9Eut_a84kMAmqjywZZ7wGmdNyPYq1uaC9h75Xuz5-NQh1C1Ubuit8LQQPrZW7fDL')"></div>
+<div class="bg-cover bg-center w-full h-full" data-alt="Close up photography of steaming Vietnamese hot beef pho noodle soup garnished with fresh scallions, lime slice and fresh chili peppers, warm atmospheric restaurant ambient lighting, rich golden broth, appetizing depth of field." style="background-image: url('{{ asset('images/placeholders/promo.svg') }}')"></div>
 <div class="absolute top-2 left-2 px-space-xs py-0.5 rounded-md bg-primary text-on-primary font-label-sm text-label-sm font-bold shadow-sm">
                 Ưu đãi -25%
               </div>

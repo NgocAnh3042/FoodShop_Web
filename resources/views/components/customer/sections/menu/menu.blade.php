@@ -14,7 +14,7 @@
                     <div class="lg:col-span-9 flex flex-col gap-space-lg min-w-0">
                         <x-customer.sections.menu.menu-toolbar />
                         <x-customer.sections.menu.menu-grid />
-                        <x-customer.sections.menu.menu-custom-set />
+                        <x-customer.sections.menu.menu-customer-set />
                         <x-customer.sections.menu.menu-pagination />
                     </div>
 

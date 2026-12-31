@@ -11,7 +11,7 @@
     <div class="relative w-full h-44 rounded-xl overflow-hidden shadow-inner group">
         <div class="bg-cover bg-center w-full h-full"
             data-alt="Traditional Hue cuisine restaurant banner showing authentic bun bo hue bowls, royal clay pots, fragrant broth steam, vintage wooden background, warm amber aesthetic, soft natural lighting."
-            style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDduiLP9QbAzqtzbg9W4xCi1cfGGyeHtkRlAxtkuSnWYo4JNXzhtuzEholDlm5mNAQPdK2YUQWq93RYRwbCmkHGbg8x0yxHjfY_BB_hC8gPD0mdsEA2an-Wzc2cKfNPNlYI8VQUPo4EjBk4Yjfq3QqeBDQ74hzh6mqSWXNkIQOtPt_jPC6y67naxlp-D4DX30LcQgmXMmr5bKo6t0mm2QqusnZbgwlRGHrPVvnBLk1c')">
+            style="background-image: url('{{ asset('images/placeholders/store.svg') }}')">
         </div>
         <div
             class="absolute inset-0 bg-inverse-surface/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity backdrop-blur-xs">
@@ -33,7 +33,7 @@
             class="relative w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden shadow-lg border-4 border-surface-container-lowest bg-surface-container">
             <img class="w-full h-full object-cover"
                 data-alt="Close up brand icon logo of an authentic Vietnamese royal bowl of Bun Bo Hue with chopsticks, warm terracotta orange and golden accents, clean minimalist restaurant branding."
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDCjPahRJGeNZfIlvY3BuILHAiKIplKoEylLWcrKdS2-7lXyik6TPS1_tGQLbbB0tMvM6lDW6pVAXzWHeUOd2NVN3nWup9sRN06XNQ90jfo_UjA0qdsF_8uZk2PNgHia4P_Xk5YInh7Uko8fbqNh57AoQop_nBQejys2G_3p0CrZTwjvNu3pLGuimMiEyXSaiPzoIPethkCanFUKqkRzkzou_el70ulckjaLQOViJ9X" />
+                src="{{ asset('images/placeholders/logo.svg') }}" />
             <button
                 class="absolute inset-0 bg-inverse-surface/40 flex items-center justify-center text-inverse-on-surface opacity-0 hover:opacity-100 transition-opacity"
                 type="button">

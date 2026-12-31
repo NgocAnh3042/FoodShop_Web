@@ -2,7 +2,7 @@
     <!-- Rich Culinary Background Photography -->
     <div class="absolute inset-0 bg-cover bg-center"
         data-alt="A luxurious overhead table flatlay of Vietnamese gourmet cuisine: smoking hot Phở bò with rare beef slices, vibrant Bún Bò Huế with lemongrass chili oil, crispy golden spring rolls, fresh basil, lime wedges, and aromatic herbs in artisanal ceramic bowls on dark rustic wood, warm amber cinematic dining lighting."
-        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBulK_B4MpiQucLTDHHPXyXVPIQ4II3sMNNUxuhb7_nK81e0Iy6W4pEsThcSHMuFpIpOKqOSbuzgGQMUgIgCMCQvw7QI6Xio6rGLcRWngnHk888vH0rITMVTsNo60fSwiYJ6vGaW4P25g9mchfIe2hgQ4eVsNp0zsZJzfv0WY2QdXkqRWWVuaN1i5EwBKs-_t33HfYrAFMfNao17Q9bYXhp3nd9ZNlI3vKEh3hH5E8b')">
+        style="background-image: url('{{ asset('images/placeholders/promo.svg') }}')">
     </div>
     <!-- Warm Culinary Gradient Overlay -->
     <div

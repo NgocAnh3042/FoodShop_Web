@@ -51,7 +51,7 @@
                 <div class="relative group rounded-xl overflow-hidden shadow-sm h-36 bg-surface-container">
                     <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                         data-alt="High resolution detailed photo of soup spilled inside plastic food delivery bag, wet noodles and broken container lid on wooden table"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAhApOVmrzLmlstGCI5o3vWidk5DCfQGXZtA641WTL8g6EX2XluqmzRzgJdxBkiCNr_QQ2BA9HpmGbae_7VpiWe9PDjRFTYBau_sHeWckow-9AlxaUb1KfbNTSymgBoK5EX7NK2h_69wSeQwd2snwfU7utcEMVs0K_3C1BCOre_dhr85aT2VF65W1ELmnT4rjyrUWpoTSfFejRyu1XuGY5R2m1FOvrYNUKH9isLrwjo" />
+                        src="{{ asset('images/placeholders/document.svg') }}" />
                     <div
                         class="absolute bottom-2 left-2 bg-inverse-surface/80 backdrop-blur-sm text-inverse-on-surface px-2 py-0.5 rounded text-[10px] font-medium">
                         Ảnh 1: Hộp súp bị nứt nắp
@@ -60,7 +60,7 @@
                 <div class="relative group rounded-xl overflow-hidden shadow-sm h-36 bg-surface-container">
                     <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                         data-alt="Detailed photo of damaged food delivery order receipt with soup stain next to customer doorstep"
-                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOtRQC3JMsbBJOCHyUavFn24pwimpnxwxCJR7Hy-V7KIy1kNAQQJCHIhZBrLxRZlh3BNaJrkowudZCMA2dgMme16lt_vY_gZHDO2IFhXNC3QEym3LilCkiEccMPV_Z8cN54HuqVt48mOIzXX_Uc2eAXM8miZxTmelWu9RHV8fJCCg-xDVv28EPkdpPYRJwB9GYAMOWvQjeDI6lnkgA_3M6YPKRlU7wamFzhVnOAidJ" />
+                        src="{{ asset('images/placeholders/document.svg') }}" />
                     <div
                         class="absolute bottom-2 left-2 bg-inverse-surface/80 backdrop-blur-sm text-inverse-on-surface px-2 py-0.5 rounded text-[10px] font-medium">
                         Ảnh 2: Hóa đơn thấm dầu mỡ
@@ -80,7 +80,7 @@
             <!-- Static Map Placeholder with data-location -->
             <div class="w-full h-32 rounded-xl bg-cover bg-center relative overflow-hidden shadow-sm flex items-end p-space-sm"
                 data-location="Phố Hàng Bông, Hoàn Kiếm, Hà Nội"
-                style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDREzk-73ZGrKSEQLDdMUu7TIgypA0DtbEodXj_v3adDkV0KhbZ1rNtHkmHsFA26_iitrQAzuUDzaqfLnAaSxjTHZ9F2_XGI-EXBgWrHm8-fgJH5i9O8bMQYvPBCJAsldtpJmBumMN2PIBLTpVq49G7PDe7JoCtmQ870pw2SyYjBtv6hk-Ictp-idQ13NxvekT-_pt7J7kCwMfxPSDhZjhuobwSQq9020Z77NJAbH1K')">
+                style="background-image: url('{{ asset('images/placeholders/map.svg') }}')">
                 <div
                     class="bg-surface/90 backdrop-blur-md rounded-lg p-space-xs w-full flex items-center justify-between text-on-surface shadow-sm">
                     <div class="flex items-center gap-2">

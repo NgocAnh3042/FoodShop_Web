@@ -39,7 +39,7 @@
 <td class="py-3.5 px-space-md">
 <div class="flex items-center gap-space-sm">
 <div class="relative">
-<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Warm close-up portrait of a friendly 24-year-old Vietnamese delivery rider named Tuan wearing a warm orange polo shirt and black helmet strap, natural daylight, restaurant background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQE_lnWIX464ODQpKFKcR020aEERI6EeVouZyMmMYiKTc_ruCGNWbUpy3B5StvMvl5d9Rgwzi343fm_j6HmSzecrN1vcVt6QIBz64-DR119NVtNeulhxR8fuEtrX-yaXC2lf1-Sba9tOdlKZinOK7JgpF2H0i4owMXfOBbAE-bGD3ZxRUXWDjAFtau-iDe63ZL8LfbKHJay3b3fuxXgTUlpzYPhmuE9XJk_ufxw6AV"/>
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Warm close-up portrait of a friendly 24-year-old Vietnamese delivery rider named Tuan wearing a warm orange polo shirt and black helmet strap, natural daylight, restaurant background." src="{{ asset('images/placeholders/avatar.svg') }}"/>
 <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-tertiary ring-2 ring-white"></span>
 </div>
 <div class="min-w-0">
@@ -93,7 +93,7 @@
 <td class="py-3.5 px-space-md">
 <div class="flex items-center gap-space-sm">
 <div class="relative">
-<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Headshot photo of Vietnamese delivery courier Khang, energetic male in his late 20s smiling, orange lanyard badge, professional street portrait." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFSGH92u1ixkL68hM-OrcLdz0QjRSrE1LAPna87lpTANNUXgBhMtjRA2p4wPZhPFRgW_rAnJYS4_ANIBbCuzmuGKGGMTk4isZzkJ08ErLG3NEPIQxfxZXcvb3xayTE8zvdsW_FJxMbUlfEJC8nY43RTuSzS1svMK8t6IdvKRDw3CZh-N9T7ZUSx6tumjrTNc9ld9i0wHasFTMfLa-rHjqpNzm3nN-UbCTbiusX091J"/>
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Headshot photo of Vietnamese delivery courier Khang, energetic male in his late 20s smiling, orange lanyard badge, professional street portrait." src="{{ asset('images/placeholders/avatar.svg') }}"/>
 <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-secondary-container ring-2 ring-white"></span>
 </div>
 <div class="min-w-0">
@@ -150,7 +150,7 @@
 <td class="py-3.5 px-space-md">
 <div class="flex items-center gap-space-sm">
 <div class="relative">
-<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Clean corporate headshot avatar of Vietnamese male courier Le Hoang Phuc, 22 years old, wearing gray jacket against neutral clean studio background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAXAnP1gVgS9g9CdJv7tV0lUihPK8rtKD37aCUVn-BF5hZnCbV-ENXlJwBq78JRTzPBkgBbB9wdHZbdXuQ1QYomIflEOFiKMcYKJrKgYRFnQvQre3VSoYdwVbf4HMeQhWsbDOq_Gxoc_VhqXhfj3GAz57qFk_wEj2Y7zLZZsaxHFpiptSQoHmbgkxBwpLmKKujGBp8uGHgrRabRQBNueP5mnJ3lojVgfPH1xRbAP5QC"/>
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Clean corporate headshot avatar of Vietnamese male courier Le Hoang Phuc, 22 years old, wearing gray jacket against neutral clean studio background." src="{{ asset('images/placeholders/avatar.svg') }}"/>
 <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-outline ring-2 ring-white"></span>
 </div>
 <div class="min-w-0">
@@ -203,7 +203,7 @@
 <td class="py-3.5 px-space-md">
 <div class="flex items-center gap-space-sm">
 <div class="relative">
-<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Portrait photo of Vietnamese delivery rider Quan, male with short haircut wearing jacket, indoor neutral lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCELgdwIxLyyCosRqP30JLXk1-dv6He9PNeiXE0NXzJKU1R5UbZIXvGhwtl31aj8_P1LJgFZ1nvFuOKGFl6B93ff-7NMfJEg-I9zP3XEsq9-PwFAJjJqTZ62mzHn5rvaMirI0FVw8yxA8Z76tyfFA90Yyd8_iFyA9Z4FnEFt0xrTrMoMVYfXK6WkiYIkZHVWqBgwRW5CjNeODdXn6iMBbbTCxxdYJoTAxmNNbNKTESP"/>
+<img class="w-10 h-10 rounded-full object-cover shadow-sm" data-alt="Portrait photo of Vietnamese delivery rider Quan, male with short haircut wearing jacket, indoor neutral lighting." src="{{ asset('images/placeholders/avatar.svg') }}"/>
 <span class="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-error ring-2 ring-white"></span>
 </div>
 <div class="min-w-0">

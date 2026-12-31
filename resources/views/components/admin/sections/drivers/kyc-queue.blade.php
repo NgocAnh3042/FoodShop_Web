@@ -27,7 +27,7 @@
         $applicants = [
             [
                 'image' =>
-                    'https://lh3.googleusercontent.com/aida-public/AB6AXuCzYyy2YBxG5DO9C6YAmkcox4A2DNNwASTOxRocm5IqEz7Tr9FzPNTeQkxMPzGW513CYCxbYeG7p2_a6E4tJXJUOMl5TA3xIEKLJuhINDN8MjZUXHsbbqqQtSiY88qL8FjmaqBqGbDcuQ7VLIFEB6SKsJk9ZetXlXDt9Sj_dIg5IrQFm3K0EILdb-i5Mt9zdkywUP9wx7QGaxiBTz2VlaYxWMBQ74Xvdt5BiKWK9wJS',
+                    asset('images/placeholders/avatar.svg'),
                 'name' => 'Võ Minh Trí',
                 'submitted' => '25 phút trước',
                 'score' => 100,
@@ -40,7 +40,7 @@
             ],
             [
                 'image' =>
-                    'https://lh3.googleusercontent.com/aida-public/AB6AXuCkPWdR0xUhfQ7_i4tpCygYD514rU22Ia9_A4MCRmUAaeyNWwlAWyUJRxBwvoH-MYiURLJPjMLvvzuoi_zTLYd9Eb4v6x0FXqrvQFT4lCd6aktjHHvukEbMcOjfe0JH_XmixC3tGQRmHnP_HzLpPka3M7cHFMRmXrf1sTlCMFu25KP-0oJBz5aRAxdPs5mDOL6vLP5NZzvsVuXIZSLRAQu3Bkbrr0LMsfbFQvkMk-Km',
+                    asset('images/placeholders/avatar.svg'),
                 'name' => 'Đỗ Quốc Thắng',
                 'submitted' => '42 phút trước',
                 'score' => 92,
@@ -53,7 +53,7 @@
             ],
             [
                 'image' =>
-                    'https://lh3.googleusercontent.com/aida-public/AB6AXuA0PzojSOyS1ylsoRHkUgPomjqIXPdvgROcCuVqxDkcPttYxSzu2DiMSHdb2oQK9vEsJB79RkA2H-N6jnbiT-zrWu5NQsRN-H_NNbw4jk7pBUH443Q4rVhxdTi0gYvyPK-VUVmnlK_EaKlZ96rBHc7pD0XzAKlg4UGHIiNcA0p6eJ69cCo0mXTfMQXfeTC92vAk-LLFQZS1zuaHI9ohMvMSHLMpDl8V_SpvrY-qI2xU',
+                    asset('images/placeholders/avatar.svg'),
                 'name' => 'Phạm Thị Mai Trâm',
                 'submitted' => '1 giờ trước',
                 'score' => 98,

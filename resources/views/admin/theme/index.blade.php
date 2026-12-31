@@ -1,40 +1,9 @@
-<x-admin-layout title="Giao diện & màu sắc">
-    <div class="flex flex-col w-full">
-
-        <x-admin.sections.theme.header />
-        <x-admin.sections.theme.active-banner />
-
-        {{-- Khung 2 cột: cấu hình bên trái (7/12), xem trước trực tiếp bên phải (5/12) --}}
-        <div class="px-space-lg pb-space-xl grid grid-cols-1 xl:grid-cols-12 gap-space-lg items-start">
-            <div class="xl:col-span-7 flex flex-col gap-space-lg">
-                <x-admin.sections.theme.presets />
-                <x-admin.sections.theme.palette-editor />
-                <x-admin.sections.theme.tokens />
-            </div>
-
-            <x-admin.sections.theme.live-preview />
+<x-admin-layout title="Giao diện hệ thống">
+    <div class="px-space-lg py-space-xl max-w-4xl mx-auto w-full">
+        <div class="rounded-xl bg-surface-container-lowest p-space-xl shadow-sm text-center flex flex-col items-center gap-space-sm">
+            <span class="px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-md">Sắp ra mắt</span>
+            <h1 class="font-headline-md text-on-surface">Tùy biến giao diện &amp; Theme</h1>
+            <p class="font-body-md text-on-surface-variant">Chức năng đang chờ API lưu cấu hình giao diện hệ thống.</p>
         </div>
     </div>
-
-    @push('scripts')
-    <script>
-(function() {
-  const slider = document.getElementById('splitRangeSlider');
-  const label = document.getElementById('splitPercentLabel');
-  if (slider && label) {
-    slider.addEventListener('input', function(e) {
-      label.textContent = e.target.value + '% Tỉ lệ';
-    });
-  }
-   // Visual feedback toggle for preview modal button
-  const toggleBtn = document.getElementById('toggleModalPreview');
-  if (toggleBtn) {
-    toggleBtn.addEventListener('click', function() {
-      alert('Đang kết nối live stream tới Simulator: iPhone 15 Pro & Samsung Galaxy S24 Ultra...');
-    });
-  }
-})();
-  
-    </script>
-    @endpush
 </x-admin-layout>

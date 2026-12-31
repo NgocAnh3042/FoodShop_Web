@@ -4,7 +4,7 @@ services:
     runtime: docker
     region: singapore
     plan: free
-    healthCheckPath: /up
+    healthCheckPath: /healthz
     envVars:
       - key: APP_NAME
         value: FoodHub

@@ -47,9 +47,16 @@ RUN sed -i 's/\r$//' /usr/local/bin/render-entrypoint.sh \
     && chmod +x /usr/local/bin/render-entrypoint.sh \
     && mkdir -p storage/framework/cache/data storage/framework/sessions storage/framework/views storage/logs bootstrap/cache \
     && php artisan package:discover --ansi \
-    && chown -R www-data:www-data storage bootstrap/cache
+    && chown -R www-data:www-data storage bootstrap/cache \
+        /etc/apache2/ports.conf \
+        /etc/apache2/sites-available/000-default.conf \
+        /var/run/apache2 \
+        /var/lock/apache2 \
+        /var/log/apache2
 
 ENV PORT=8080
 EXPOSE 8080
+
+USER www-data
 
 ENTRYPOINT ["/usr/local/bin/render-entrypoint.sh"]
